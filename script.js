@@ -259,3 +259,35 @@ if (document.querySelector('#drinks') && !document.querySelector('script[src^="c
   c4sSectionScript.addEventListener('load', () => applyClearNumberGlyphs(document.getElementById('cigar-4-soldier')));
   document.head.appendChild(c4sSectionScript);
 }
+
+// Christmas 2026 closure notice: same-origin script for strict CSP.
+
+(function () {
+  // 2027-01-02 00:00 in America/New_York (EST).
+  var expires = Date.parse('2027-01-02T05:00:00Z');
+  var christmasStart = Date.parse('2026-12-25T05:00:00Z');
+  var christmasEnd = Date.parse('2026-12-26T05:00:00Z');
+  function updateHoliday() {
+    var now = Date.now();
+    document.querySelectorAll('.empire-holiday-notice').forEach(function (notice) {
+      notice.hidden = now >= expires;
+    });
+    var hours = document.getElementById('hoursStatus');
+    if (hours && now >= christmasStart && now < christmasEnd) {
+      hours.textContent = 'Closed today · Christmas Day';
+      hours.classList.add('empire-holiday-closed');
+      var chip = hours.closest('.status-chip');
+      if (chip) chip.classList.add('empire-holiday-closed-chip');
+    } else if (hours && hours.classList.contains('empire-holiday-closed')) {
+      hours.classList.remove('empire-holiday-closed');
+      var previousChip = hours.closest('.status-chip');
+      if (previousChip) previousChip.classList.remove('empire-holiday-closed-chip');
+      if (typeof updateTodayHours === 'function') updateTodayHours();
+    }
+  }
+  updateHoliday();
+  document.addEventListener('DOMContentLoaded', updateHoliday);
+  window.addEventListener('pageshow', updateHoliday);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) updateHoliday(); });
+  setInterval(updateHoliday, 60000);
+})();
