@@ -730,3 +730,9 @@ button:focus-visible,a:focus-visible{outline:2px solid #f2eee8;outline-offset:5p
     height:clamp(280px,48svh,480px);
   }
 }
+
+/* Standalone wordmarks from square source artwork: crop empty outer space. */
+.brand-logo-panel.wordmark-black{background:#000}
+.brand-logo-panel.wordmark-white{background:#fff}
+.brand-logo-panel.wordmark-black img,
+.brand-logo-panel.wordmark-white img{width:100%;height:100%;object-fit:cover;object-position:center}
