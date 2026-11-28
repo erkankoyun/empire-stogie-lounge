@@ -226,7 +226,7 @@ function applyClearNumberGlyphs(root = document.body) {
     const parent = node.parentElement;
     const text = node.nodeValue || '';
     if (!parent || !/\d/.test(text)) return;
-    if (parent.closest('script, style, .site-number')) return;
+    if (parent.closest('script, style, .site-number, #empireHolidayHome')) return;
 
     const parts = text.split(/(\d+(?::\d+)?)/g);
     if (parts.length < 2) return;
