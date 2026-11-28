@@ -25,7 +25,7 @@ function BrandLogo({ brand }) {
   return (
     <span className={`brand-logo-panel ${brand.tone === "dark" ? "dark" : "light"}`} aria-hidden="true">
       {brand.logo && !failed ? (
-        <img src={`./assets/brands/${brand.logo}`} className={brand.fit ? `logo-${brand.fit}` : undefined} alt="" width="240" height="128" loading="lazy" decoding="async" onError={() => setFailed(true)}/>
+        <img src={`./assets/brands/${brand.logo}?v=20261128`} alt="" width="240" height="128" loading="lazy" decoding="async" onError={() => setFailed(true)}/>
       ) : <span className="brand-monogram">{brand.initials}</span>}
     </span>
   );

@@ -39,3 +39,21 @@ Added Montecristo 2026-10-16:
 | montecristo.webp | https://www.montecristocigars.com/ | https://www.montecristocigars.com/cdn/shop/files/montecristo-logo.png?v=1755761341 |
 
 Montecristo represents the U.S. Altadis portfolio. Original red-and-gold mark; red card glow.
+
+## November 28, 2026 review
+
+All 19 Explorer cards were checked against their source artwork. The nine exports below use lossless WebP, with surrounding blank space trimmed where present. The Alec & Bradley wordmark comes from Casa Del Puro's listing for that specific brand. The other eight files come directly from the brand websites.
+
+| Card asset | Page carrying the artwork | Published image |
+| --- | --- | --- |
+| alec-and-bradley.webp | [Casa Del Puro, Alec & Bradley](https://casadelpuro.com/en/product-category/honduran-cigars/alec-bradley-cigares-honduriens-2/) | [Distinct ampersand wordmark](https://pim.cigarpassion.com/upload/c/alec-bradley-cigares-honduriens-2.jpg) |
+| foundation.webp | [Foundation](https://foundationcigarcompany.com/) | [Full-color mark](https://foundationcigarcompany.com/wp-content/uploads/2025/01/cropped-NewColorLogo200Rec.png) |
+| west-tampa.webp | [West Tampa](https://www.westtampatobacco.com/) | [Original header shield](https://static.wixstatic.com/media/6be02d_07667caebd9b4d6e9ce8296fcdac1ca3~mv2.png) |
+| new-mercy-moto.webp | [New Mercy Moto](https://newmercymotocigars.com/) | [Header logo](https://newmercymotocigars.com/cdn/shop/files/NMM_FINAL_MAIL_COLORED_LOGO.png?v=1775567988&width=1500) |
+| oliva.webp | [Oliva](https://olivacigar.com/cigar-smoking-world-championship/) | [Gold Oliva wordmark](https://olivacigar.com/wp-content/uploads/2024/12/oliva-logo.png) |
+| rocky-patel.webp | [Rocky Patel](https://www.rockypatel.com/) | [Full-size white header logo](https://www.rockypatel.com/wp-content/uploads/2019/10/RP_24-12-26_RP-Logos_RP-Logo-Main_White.png) |
+| la-flor-dominicana.webp | [La Flor Dominicana](https://www.laflordominicana.com/) | [Gold header wordmark](https://static.wixstatic.com/media/81dd5b_1c9ab74143634fc3af987f3590777b5c~mv2.png) |
+| kristoff.webp | [Kristoff](https://kristoff.com/) | [White header logo](https://kristoff.com/wp-content/uploads/2023/12/Updated-Kristoff-Logo-1.png) |
+| montecristo.webp | [Montecristo USA](https://www.montecristocigars.com/) | [Red-and-gold header logo](https://www.montecristocigars.com/cdn/shop/files/montecristo-logo.png?v=1755761341) |
+
+The current CAO, Cohiba, Diesel, Macanudo and Plasencia vectors matched the archived manufacturer files. Punch's current vector paths and published fill colors also matched. The visible pixels of the Perdomo, Artesano Del Tobacco, My Father and Arturo Fuente card artwork matched their current site images.

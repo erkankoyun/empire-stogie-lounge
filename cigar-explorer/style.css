@@ -527,8 +527,6 @@ button:focus-visible,a:focus-visible{outline:2px solid #f2eee8;outline-offset:5p
 .brand-logo-panel.light{background:#f5f2ec;color:#17191e}
 .brand-logo-panel.dark{background:#090b0e;color:#f2eee8;border:1px solid rgba(255,255,255,.08)}
 .brand-logo-panel img{display:block;width:100%;height:100%;object-fit:contain}
-.brand-logo-panel img.logo-wide{object-fit:cover}
-.brand-logo-panel img.logo-zoom{transform:scale(1.4)}
 .brand-logo-panel .brand-monogram{color:inherit}
 .brand-pending{
   grid-area:brands;position:relative;z-index:5;width:min(100%,720px);
