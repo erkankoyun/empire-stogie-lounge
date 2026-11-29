@@ -22,3 +22,6 @@
 .products-page .pipe-product-grid .in-store-product-photo{aspect-ratio:2/1;padding:8px}
 .products-page .pipe-product-grid .in-store-product-info h4{margin:0 0 7px;font:600 1rem/1.4 Inter,Arial,sans-serif;color:#f2e8d9;letter-spacing:0}
 @media(max-width:600px){.products-page .pipe-product-grid .in-store-product-photo{padding:4px}.products-page .pipe-product-grid .in-store-product-info h4{font-size:.9rem}}
+
+/* Humidor catalog category. */
+.products-page .in-store-humidor{margin-top:48px;padding-top:30px;border-top:1px solid rgba(213,172,112,.25);scroll-margin-top:100px}
