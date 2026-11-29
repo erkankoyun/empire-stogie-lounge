@@ -11,3 +11,8 @@
 .products-page .site-header nav a[aria-current="page"]{color:#d5ac70}
 @media(max-width:600px){.products-page .in-store-product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.products-page .in-store-product-photo{padding:8px}.products-page .in-store-product-info{padding:12px}.products-page .in-store-product-info h3{font-size:.9rem}.products-page .in-store-product-info p{font-size:.76rem}}
 @media(max-width:350px){.products-page .in-store-product-grid{grid-template-columns:1fr}}
+
+/* Pipe catalog category headings. */
+.products-page .in-store-pipes{margin-top:48px;padding-top:30px;border-top:1px solid rgba(213,172,112,.25);scroll-margin-top:100px}
+.products-page .pipe-subcategory-title{font:600 1.15rem/1.4 Inter,Arial,sans-serif;color:#eee4d6;margin:0 0 18px}
+.products-page #meerschaum{scroll-margin-top:100px}
