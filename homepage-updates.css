@@ -155,3 +155,12 @@
 .topbar .topbar-membership-link{border-left:1px solid rgba(213,172,112,.35);padding-left:14px;letter-spacing:.035em}
 .topbar .topbar-links a:hover,.topbar .topbar-links a:focus-visible{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:820px){.topbar{height:auto;min-height:34px;padding:7px 12px}.topbar .topbar-links{gap:5px 10px;width:100%;text-align:center;font-size:clamp(.63rem,2.6vw,.72rem);letter-spacing:.025em}.topbar .topbar-membership-link{padding-left:0;border-left:0}}
+
+/* In-store product gallery section. */
+.in-store-products{background:#0b0a09;color:#eee4d6;padding:clamp(48px,6vw,90px) clamp(18px,5vw,80px);border-top:1px solid rgba(213,172,112,.22);scroll-margin-top:100px}
+.in-store-products-shell{width:min(100%,1300px);margin:0 auto}
+.in-store-products .section-eyebrow{color:#d5ac70;margin:0 0 12px}
+.in-store-products .section-display{margin:0 0 16px;color:#eee4d6}
+.in-store-products .section-copy{color:#bfb5a8;margin:0}
+@media(min-width:1651px){.site-header nav{gap:clamp(8px,.75vw,15px)}.site-header nav a{font-size:clamp(.78rem,.8vw,.95rem)}}
+@media(max-width:1650px){.site-header.nav-open nav{max-height:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain}}
