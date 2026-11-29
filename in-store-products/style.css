@@ -1,0 +1,13 @@
+/* Dedicated product catalog page. Shared site header and footer retain their original appearance. */
+.products-page .in-store-products{min-height:55vh;padding-top:clamp(42px,6vw,88px)}
+.products-page .in-store-products .section-display{font-size:clamp(2.65rem,6vw,5.3rem);line-height:1.05}
+.products-page .in-store-products .section-copy{max-width:650px;line-height:1.65}
+.products-page .products-back{display:inline-flex;align-items:center;color:#d5ac70;font-size:.85rem;margin-bottom:26px;text-decoration:none}
+.products-page .products-back:hover,.products-page .products-back:focus-visible{text-decoration:underline}
+.products-page .apparel-category-title{color:#d5ac70;font-size:1.5rem;line-height:1.3;margin:0 0 20px}
+.products-page .in-store-product-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));max-width:1080px;gap:24px}
+.products-page .in-store-product-card{max-width:none}
+.products-page .in-store-product-info h3{margin:0 0 7px;font:600 1rem/1.4 Inter,Arial,sans-serif;color:#f2e8d9;letter-spacing:0}
+.products-page .site-header nav a[aria-current="page"]{color:#d5ac70}
+@media(max-width:600px){.products-page .in-store-product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.products-page .in-store-product-photo{padding:8px}.products-page .in-store-product-info{padding:12px}.products-page .in-store-product-info h3{font-size:.9rem}.products-page .in-store-product-info p{font-size:.76rem}}
+@media(max-width:350px){.products-page .in-store-product-grid{grid-template-columns:1fr}}
