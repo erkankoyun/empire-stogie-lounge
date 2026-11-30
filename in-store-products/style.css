@@ -63,3 +63,15 @@
 @media(max-width:1050px){.products-page #pipe-tobacco .tobacco-product-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}
 @media(max-width:600px){.products-page #pipe-tobacco .tobacco-product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.products-page #pipe-tobacco .in-store-product-info h5{font-size:.9rem}}
 @media(max-width:350px){.products-page #pipe-tobacco .tobacco-product-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Bulk pipe tobacco: portrait jars, aligned product cards and compact brand groups. */
+.products-page #bulk-pipe-tobacco{margin-top:36px;scroll-margin-top:100px}
+.products-page #bulk-pipe-tobacco .bulk-tobacco-layout{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;max-width:1080px}
+.products-page #bulk-pipe-tobacco .bulk-tobacco-brand{min-width:0;display:flex;flex-direction:column}
+.products-page #bulk-pipe-tobacco .bulk-tobacco-wide{grid-column:1/-1}
+.products-page #bulk-pipe-tobacco .bulk-tobacco-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;flex:1;align-items:stretch}
+.products-page #bulk-pipe-tobacco .bulk-tobacco-wide .bulk-tobacco-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.products-page #bulk-pipe-tobacco .bulk-tobacco-brand:not(.bulk-tobacco-wide) .tobacco-brand-title{min-height:2.8em}
+.products-page #bulk-pipe-tobacco .in-store-product-photo{aspect-ratio:3/4}
+@media(max-width:800px){.products-page #bulk-pipe-tobacco .bulk-tobacco-layout,.products-page #bulk-pipe-tobacco .bulk-tobacco-wide .bulk-tobacco-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+@media(max-width:350px){.products-page #bulk-pipe-tobacco .bulk-tobacco-layout,.products-page #bulk-pipe-tobacco .bulk-tobacco-wide .bulk-tobacco-grid{grid-template-columns:minmax(0,1fr)}.products-page #bulk-pipe-tobacco .bulk-tobacco-brand:not(.bulk-tobacco-wide) .tobacco-brand-title{min-height:0}}
