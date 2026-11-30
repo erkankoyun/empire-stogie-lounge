@@ -212,3 +212,28 @@
   .footer-premium .footer-grid{column-gap:12px}
   .footer-premium .footer-col>a,.footer-premium .footer-col>span{font-size:.79rem}
 }
+
+/* Homepage gift card announcement: independent of Christmas closure expiry. */
+.hero.hero-v3 .hero-copy #empireGiftCardHome{
+  box-sizing:border-box;display:grid;grid-template-columns:clamp(74px,8vw,116px) minmax(0,1fr);
+  align-items:center;width:100%;max-width:100%;min-width:0;flex-shrink:0;
+  margin:0 0 20px;padding:clamp(16px,2vw,28px);gap:clamp(14px,2vw,24px);
+  background:#17130e;border:1px solid #59452b;border-radius:16px;text-align:left;
+}
+#empireGiftCardHome .empire-gift-card-art{display:block;width:100%;height:auto;max-width:100%}
+#empireGiftCardHome .empire-gift-copy{display:grid;gap:7px;min-width:0;font-family:Inter,Arial,sans-serif;letter-spacing:0;word-break:normal;overflow-wrap:normal}
+#empireGiftCardHome .empire-gift-eyebrow{color:#d7b16d;font-size:clamp(.65rem,.85vw,.8rem);line-height:1.45;font-weight:600;letter-spacing:.065em}
+#empireGiftCardHome .empire-gift-title{display:block;margin:0;font-family:Inter,Arial,sans-serif;font-size:clamp(1.2rem,2.05vw,1.9rem);line-height:1.25;font-weight:700;color:#f6e4c3;letter-spacing:0}
+#empireGiftCardHome .empire-gift-available{color:#d7b16d;font-size:clamp(.88rem,1.25vw,1.12rem);font-weight:600;line-height:1.45}
+#empireGiftCardHome .empire-gift-details{color:#c4b8a6;font-size:clamp(.8rem,1vw,.95rem);line-height:1.5}
+#empireGiftCardHome .empire-gift-evergreen{display:none}
+#empireHolidayHome[hidden]+#empireGiftCardHome .empire-gift-seasonal{display:none}
+#empireHolidayHome[hidden]+#empireGiftCardHome .empire-gift-evergreen{display:inline}
+@media(max-width:600px){
+  .hero.hero-v3 .hero-copy #empireGiftCardHome{grid-template-columns:78px minmax(0,1fr);padding:16px;gap:14px;border-radius:14px}
+  #empireGiftCardHome .empire-gift-title{font-size:clamp(1rem,5vw,1.35rem)}
+  #empireGiftCardHome .empire-gift-eyebrow{font-size:.65rem}
+  #empireGiftCardHome .empire-gift-available{font-size:.88rem}
+  #empireGiftCardHome .empire-gift-details{font-size:.8rem}
+}
+@media(max-width:340px){.hero.hero-v3 .hero-copy #empireGiftCardHome{grid-template-columns:60px minmax(0,1fr);padding:12px;gap:10px}}
