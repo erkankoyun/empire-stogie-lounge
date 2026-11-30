@@ -258,14 +258,9 @@
 }
 
 .lca-locator-mark {
-  display: grid;
-  place-items: center;
+  display: block;
   width: clamp(100px, 15vw, 180px);
-  aspect-ratio: 1;
-  border: 6px double #d5ac70;
-  border-radius: 50%;
-  color: #d5ac70;
-  font: 700 clamp(2rem, 5vw, 4.5rem)/1 Georgia, serif;
+  height: auto;
 }
 
 .lca-locator-copy {
