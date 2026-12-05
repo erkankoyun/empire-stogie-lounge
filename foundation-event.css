@@ -1,6 +1,6 @@
 .foundation-event {
   display: grid;
-  grid-template-columns: clamp(74px, 24%, 125px) minmax(0, 1fr);
+  grid-template-columns: minmax(60px, 24%) minmax(0, 1fr);
   align-items: center;
   gap: clamp(10px, 2vw, 20px);
   margin: 14px 0;
@@ -17,7 +17,9 @@
 .foundation-event-logo {
   display: block;
   width: 100%;
+  max-width: 125px;
   height: auto;
+  justify-self: center;
 }
 .foundation-event-title {
   margin: 0;

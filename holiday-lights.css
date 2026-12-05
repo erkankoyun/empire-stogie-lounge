@@ -1,7 +1,4 @@
 .holiday-lights {
-  --holiday-gold: #ffd27a;
-  --holiday-red: #ef7974;
-  --holiday-green: #7addad;
   position: fixed;
   inset: 0;
   z-index: 5;
@@ -11,70 +8,84 @@
 .holiday-lights-horizontal,
 .holiday-lights-side {
   position: absolute;
-  background-repeat: repeat;
 }
 
 .holiday-lights-horizontal {
   inset-inline: 0;
-  height: 8px;
-  background-image:
-    radial-gradient(circle at 11px 3px, var(--holiday-gold) 1.5px, transparent 4px),
-    radial-gradient(circle at 33px 3px, var(--holiday-red) 1.5px, transparent 4px),
-    radial-gradient(circle at 55px 3px, var(--holiday-green) 1.5px, transparent 4px);
-  background-size: 66px 8px;
-  animation: holiday-light-shimmer 2.4s ease-in-out 2;
+  height: 15px;
+  background: linear-gradient(#27352a, #27352a) top 2px left / 100% 1px no-repeat;
 }
 
-.holiday-lights-top {
-  top: env(safe-area-inset-top, 0px);
-}
-
+.holiday-lights-top { top: env(safe-area-inset-top, 0px); }
 .holiday-lights-bottom {
   bottom: env(safe-area-inset-bottom, 0px);
-  background-position: 22px 1px;
-  animation-direction: reverse;
+  transform: rotate(180deg);
 }
 
 .holiday-lights-side {
-  top: calc(8px + env(safe-area-inset-top, 0px));
-  bottom: calc(8px + env(safe-area-inset-bottom, 0px));
-  width: 8px;
-  background-image:
-    radial-gradient(circle at 4px 13px, var(--holiday-green) 1.5px, transparent 4px),
-    radial-gradient(circle at 4px 41px, var(--holiday-gold) 1.5px, transparent 4px),
-    radial-gradient(circle at 4px 69px, var(--holiday-red) 1.5px, transparent 4px);
-  background-size: 8px 84px;
-  animation: holiday-light-shimmer 2.4s ease-in-out 2;
+  inset-block: calc(15px + env(safe-area-inset-top, 0px)) calc(15px + env(safe-area-inset-bottom, 0px));
+  width: 13px;
+  background: linear-gradient(#27352a, #27352a) top left 1px / 1px 100% no-repeat;
 }
-
-.holiday-lights-left {
-  left: env(safe-area-inset-left, 0px);
-}
-
+.holiday-lights-left { left: env(safe-area-inset-left, 0px); }
 .holiday-lights-right {
   right: env(safe-area-inset-right, 0px);
-  background-position: 0 28px;
-  animation-direction: reverse;
+  transform: scaleX(-1);
 }
 
-@keyframes holiday-light-shimmer {
-  0%, 100% { opacity: 1; }
-  50% { opacity: .48; }
+.holiday-lights span {
+  --led: #ffc257;
+  --led-tip: #fff3c4;
+  --led-glow: #ffad465e;
+  --led-offset: 0px;
+  position: absolute;
+  inset: 0;
+  animation: holiday-led-blink 3.6s ease-in-out infinite;
 }
 
-@media (max-width: 600px) {
-  .holiday-lights-side {
-    width: 6px;
-  }
+.holiday-lights span:nth-child(2) {
+  --led: #ff555d;
+  --led-tip: #ffdbd1;
+  --led-glow: #ff33466b;
+  --led-offset: 24px;
+  animation-delay: -1.2s;
+}
 
-  .holiday-lights-left {
-    background-position-x: -1px;
-  }
+.holiday-lights span:nth-child(3) {
+  --led: #53e9ae;
+  --led-tip: #d6ffec;
+  --led-glow: #39e2a660;
+  --led-offset: 48px;
+  animation-delay: -2.4s;
+}
+
+.holiday-lights-horizontal span {
+  background-image:
+    radial-gradient(ellipse 2.6px 4.3px at 12px 8px, var(--led-tip) 5%, var(--led) 54%, #161711 94%, transparent 100%),
+    radial-gradient(ellipse 7px 7px at 12px 8px, var(--led-glow), transparent 100%);
+  background-size: 72px 15px;
+  background-position: var(--led-offset) 0;
+}
+
+.holiday-lights-side span {
+  background-image:
+    radial-gradient(ellipse 4.1px 2.5px at 5px 12px, var(--led-tip) 5%, var(--led) 55%, #161711 94%, transparent 100%),
+    radial-gradient(ellipse 7px 7px at 5px 12px, var(--led-glow), transparent 100%);
+  background-size: 13px 72px;
+  background-position: 0 var(--led-offset);
+}
+
+@keyframes holiday-led-blink {
+  0%, 100% { opacity: .30; }
+  22%, 56% { opacity: 1; }
+  75% { opacity: .30; }
+}
+
+body:has(#holidayLightMotion:not(:checked)) .holiday-lights span {
+  animation: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .holiday-lights-horizontal,
-  .holiday-lights-side {
-    animation: none;
-  }
+  .holiday-lights span { animation: none; }
+  .holiday-light-control { display: none; }
 }

@@ -3,28 +3,30 @@
   justify-content: center;
   align-items: center;
   gap: clamp(3px, 2vw, 24px);
-  min-height: 24px;
+  min-height: 30px;
   overflow: hidden;
-  background: radial-gradient(ellipse at center, #1d2920, transparent 72%);
+  background: radial-gradient(ellipse at 50% 35%, #243a2b, #111710 62%, #0c0c0a);
+  border-block: 1px solid #362d21;
 }
 
 .holiday-sprig {
   position: relative;
   display: block;
-  width: clamp(32px, 10vw, 94px);
-  height: 18px;
+  width: clamp(47px, 12vw, 112px);
+  height: 24px;
   flex: 0 0 auto;
   background:
-    linear-gradient(0deg, #a17d50, #a17d50) center / 100% 1px no-repeat,
-    repeating-linear-gradient(41deg, transparent 0 6px, #4d7754 7px 8px, #274735 9px 11px, transparent 12px 14px) top / 100% 9px no-repeat,
-    repeating-linear-gradient(-41deg, transparent 0 6px, #52805a 7px 8px, #2e503a 9px 11px, transparent 12px 14px) bottom / 100% 9px no-repeat;
+    linear-gradient(0deg, #725a35, #bc9651) center / 100% 1px no-repeat,
+    repeating-linear-gradient(34deg, transparent 0 3px, #28482e 3.5px 4px, #75a46b 4.5px 5px, #3e7148 5.5px 6px, transparent 7px 9px) top / 100% 12px no-repeat,
+    repeating-linear-gradient(-34deg, transparent 0 3px, #172f24 3.5px 4px, #5c9060 4.5px 5px, #365c3d 5.5px 6px, transparent 7px 9px) bottom / 100% 12px no-repeat;
+  clip-path: polygon(0 50%, 15% 24%, 46% 0, 88% 22%, 100% 50%, 87% 79%, 48% 100%, 14% 76%);
 }
 
 .holiday-sprig i {
   position: absolute;
-  inset: 6px auto auto 48%;
-  width: 7px;
-  height: 8px;
+  inset: 7px auto auto 47%;
+  width: 10px;
+  height: 10px;
   border-radius: 50%;
   background: radial-gradient(circle at 35% 25%, #ffdf99, #b28245 57%, #68421f);
   box-shadow: 0 0 4px #e5c38166;
@@ -41,6 +43,8 @@
 }
 
 .holiday-event-trim {
+  position: absolute;
+  inset: 0;
   pointer-events: none;
 }
 
@@ -95,14 +99,25 @@
   to { transform: translate(3px, 10px); opacity: .58; }
 }
 
-.footer-premium > .holiday-greeting {
+.footer-premium > .holiday-footer {
   grid-column: 1 / -1;
-  margin: 0;
   padding: 0 8px 12px;
+  text-align: center;
+}
+
+.holiday-footer .holiday-greeting {
+  margin: 0;
   color: #e4c48d;
   text-align: center;
   font: 600 clamp(1.25rem, 3vw, 1.75rem)/1.25 "Cormorant Garamond", Georgia, serif;
 }
+
+.holiday-light-control {
+  color: #e7d5b3;
+  font-size: .75rem;
+}
+
+.holiday-light-control input { accent-color: #d6aa65; }
 
 @media (max-width: 600px) {
   .holiday-garland .holiday-sprig:nth-child(n + 6),
@@ -115,4 +130,6 @@
   .holiday-snow span {
     animation: none;
   }
+
+  .holiday-light-control { display: none; }
 }

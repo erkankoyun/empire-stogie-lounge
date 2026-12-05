@@ -76,10 +76,10 @@
 
 <!-- Temporary Christmas 2026 notice; automatically hidden January 2, 2027 (New York time). -->
 
-<link href="foundation-event.css" rel="stylesheet"/>
+<link href="foundation-event.css?v=20261205-led" rel="stylesheet"/>
 <script defer src="foundation-event.js"></script>
-<link rel="stylesheet" href="holiday-lights.css"/>
-<link rel="stylesheet" href="holiday-decor.css"/>
+<link rel="stylesheet" href="holiday-lights.css?v=20261205-led"/>
+<link rel="stylesheet" href="holiday-decor.css?v=20261205-led"/>
 </head>
 <body>
 <a class="skip-link" href="#mainContent">Skip to main content</a>
@@ -458,7 +458,10 @@
 </section>
 </main>
 <footer class="footer-premium">
+<div class="holiday-footer">
 <p class="holiday-greeting">Happy Holidays from Empire Stogie Lounge</p>
+<label class="holiday-light-control"><input id="holidayLightMotion" type="checkbox" checked/> Animate holiday lights</label>
+</div>
 <div class="footer-grid">
 <div class="footer-brand">
 <picture class="empire-logo-picture"><source type="image/webp" srcset="assets/kesikuclu-192.webp 192w, assets/kesikuclu-384.webp 384w" sizes="(max-width:600px) 64px, 76px"/><img alt="Empire Stogie Lounge logo" class="footer-logo official-logo" src="assets/kesikuclu.png" width="384" height="384" loading="lazy" decoding="async"/></picture>
@@ -494,10 +497,10 @@
 
 
 <div class="holiday-lights" aria-hidden="true">
-  <div class="holiday-lights-horizontal holiday-lights-top"></div>
-  <div class="holiday-lights-horizontal holiday-lights-bottom"></div>
-  <div class="holiday-lights-side holiday-lights-left"></div>
-  <div class="holiday-lights-side holiday-lights-right"></div>
+  <div class="holiday-lights-horizontal holiday-lights-top"><span></span><span></span><span></span></div>
+  <div class="holiday-lights-horizontal holiday-lights-bottom"><span></span><span></span><span></span></div>
+  <div class="holiday-lights-side holiday-lights-left"><span></span><span></span><span></span></div>
+  <div class="holiday-lights-side holiday-lights-right"><span></span><span></span><span></span></div>
 </div>
 </body>
 </html>
