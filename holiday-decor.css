@@ -1,0 +1,118 @@
+.holiday-garland {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(3px, 2vw, 24px);
+  min-height: 24px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at center, #1d2920, transparent 72%);
+}
+
+.holiday-sprig {
+  position: relative;
+  display: block;
+  width: clamp(32px, 10vw, 94px);
+  height: 18px;
+  flex: 0 0 auto;
+  background:
+    linear-gradient(0deg, #a17d50, #a17d50) center / 100% 1px no-repeat,
+    repeating-linear-gradient(41deg, transparent 0 6px, #4d7754 7px 8px, #274735 9px 11px, transparent 12px 14px) top / 100% 9px no-repeat,
+    repeating-linear-gradient(-41deg, transparent 0 6px, #52805a 7px 8px, #2e503a 9px 11px, transparent 12px 14px) bottom / 100% 9px no-repeat;
+}
+
+.holiday-sprig i {
+  position: absolute;
+  inset: 6px auto auto 48%;
+  width: 7px;
+  height: 8px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 25%, #ffdf99, #b28245 57%, #68421f);
+  box-shadow: 0 0 4px #e5c38166;
+}
+
+.holiday-garland .holiday-sprig:nth-child(even) i {
+  background: repeating-linear-gradient(150deg, #805c3e 0 2px, #4a3023 2px 3px);
+  box-shadow: none;
+  transform: rotate(-30deg);
+}
+
+.foundation-event {
+  position: relative;
+}
+
+.holiday-event-trim {
+  pointer-events: none;
+}
+
+.holiday-event-trim .holiday-sprig {
+  position: absolute;
+  width: 38px;
+  top: -5px;
+  left: 3px;
+  transform: rotate(-15deg);
+}
+
+.holiday-event-trim .holiday-sprig:last-child {
+  inset: auto 3px -5px auto;
+  transform: rotate(165deg);
+}
+
+.holiday-event-trim i {
+  border-radius: 65% 25% 65% 25%;
+  background: #9a3449;
+  box-shadow: 4px 2px #6f2335;
+}
+
+.holiday-snow {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 32%;
+  z-index: 2;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.holiday-snow span {
+  position: absolute;
+  inset: 16% auto auto 8%;
+  color: #fff9ea;
+  font-size: 8px;
+  opacity: .58;
+  text-shadow: 0 0 5px #fff9ea;
+  animation: holiday-snow-drift 4.8s ease-in-out;
+}
+
+.holiday-snow span:nth-child(2) { top: 34%; left: 14%; font-size: 5px; }
+.holiday-snow span:nth-child(3) { top: 6%; left: 20%; }
+.holiday-snow span:nth-child(4) { top: 27%; left: 4%; font-size: 6px; }
+.holiday-snow span:nth-child(5) { top: 12%; left: 80%; font-size: 6px; }
+.holiday-snow span:nth-child(6) { top: 21%; left: 88%; }
+.holiday-snow span:nth-child(7) { top: 4%; left: 93%; }
+.holiday-snow span:nth-child(8) { top: 34%; left: 96%; font-size: 5px; }
+
+@keyframes holiday-snow-drift {
+  from { transform: translate(-4px, -14px); opacity: 0; }
+  to { transform: translate(3px, 10px); opacity: .58; }
+}
+
+.footer-premium > .holiday-greeting {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 0 8px 12px;
+  color: #e4c48d;
+  text-align: center;
+  font: 600 clamp(1.25rem, 3vw, 1.75rem)/1.25 "Cormorant Garamond", Georgia, serif;
+}
+
+@media (max-width: 600px) {
+  .holiday-garland .holiday-sprig:nth-child(n + 6),
+  .holiday-snow span:nth-child(even) {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .holiday-snow span {
+    animation: none;
+  }
+}
