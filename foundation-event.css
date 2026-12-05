@@ -1,0 +1,57 @@
+.foundation-event {
+  display: grid;
+  grid-template-columns: clamp(74px, 24%, 125px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(10px, 2vw, 20px);
+  margin: 14px 0;
+  padding: clamp(10px, 2vw, 18px);
+  border: 1px solid #8e6b40;
+  border-radius: 12px;
+  background: #12100d;
+  color: #f6ebd7;
+}
+.foundation-event[hidden],
+.foundation-event-clock[hidden] {
+  display: none;
+}
+.foundation-event-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.foundation-event-title {
+  margin: 0;
+  color: #f6ebd7;
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  line-height: 1.1;
+}
+.foundation-event-date {
+  display: block;
+  margin-top: 5px;
+  color: #e4c48d;
+  font-size: .85rem;
+}
+.foundation-event-clock {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+  margin-top: 10px;
+  max-width: 280px;
+  text-align: center;
+}
+.foundation-event-clock > span {
+  padding: 5px 0;
+  border-radius: 5px;
+  background: #262017;
+}
+.foundation-event-clock strong,
+.foundation-event-clock small {
+  display: block;
+}
+.foundation-event-clock strong {
+  font-size: clamp(.95rem, 3vw, 1.35rem);
+  font-variant-numeric: tabular-nums;
+}
+.foundation-event-clock small {
+  font-size: clamp(.53rem, 1.6vw, .7rem);
+}
