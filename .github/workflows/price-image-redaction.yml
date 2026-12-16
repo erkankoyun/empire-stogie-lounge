@@ -1,0 +1,103 @@
+name: Prepare price-redacted image previews
+on:
+  push:
+    branches: [image-price-redaction]
+    paths: ['.github/workflows/price-image-redaction.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  redact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install image processing dependency
+        run: python -m pip install Pillow
+      - name: Redact visually identified price areas, retaining dimensions
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image, ImageOps, ImageFilter, ImageDraw, ImageStat
+          import re
+          # Coordinates refer to the visually reviewed 768px previews.
+          # The rectangles target price stickers, not entire images.
+          hero = {
+              'SLAYT3': [(79,598,114,618),(167,596,211,619),(340,506,365,525),(321,629,354,645),(276,617,306,638),(67,765,114,784),(130,745,174,765),(184,727,232,754),(400,686,412,697)],
+              'SLAYT4': [(4,239,63,263),(202,246,261,269),(397,247,451,268),(594,255,652,278),(154,506,202,527),(331,527,386,552),(540,537,589,565),(741,530,768,556),(145,750,195,781),(353,749,404,780),(533,758,587,792),(712,756,765,792),(164,931,219,958),(337,927,383,956),(530,907,581,937),(691,909,743,937)],
+              'SLAYT6': [(106,43,116,64),(71,56,86,77),(159,271,172,289),(252,278,268,297),(315,279,331,299),(452,293,477,320),(675,297,715,330),(407,459,430,486),(543,512,576,544),(74,424,91,440),(147,455,174,475),(264,449,279,462),(274,615,289,633)],
+              'SLAYT7': [(81,23,110,35),(260,381,281,420),(377,454,409,501),(544,549,588,612),(150,141,174,161),(257,126,282,147),(353,127,373,145),(505,106,526,123)],
+              'SLAYT8': [(15,189,56,210),(112,141,150,155),(334,155,371,172),(548,169,585,184),(58,363,96,383),(128,366,168,385),(197,367,237,388),(300,382,333,400),(352,387,386,407),(404,390,444,408),(463,390,499,408),(526,388,562,409),(709,303,738,324),(637,387,673,409),(206,450,244,469),(392,465,428,486),(613,561,647,577),(703,566,736,580),(57,595,97,615),(252,607,290,627),(394,606,430,626),(464,611,495,632),(621,613,653,637),(46,859,85,876),(164,853,201,872),(291,853,328,869),(405,852,443,868),(517,849,552,866),(638,849,675,866),(33,983,72,1001),(121,981,157,998),(255,999,291,1013),(365,995,403,1008),(455,990,492,1003),(551,991,589,1006),(652,987,686,1000),(752,985,768,1002)],
+              'SLAYT9': [(85,223,112,248),(34,333,77,351),(292,243,312,263),(370,255,385,272),(502,257,515,275),(229,392,245,415),(353,382,372,409),(105,589,126,611),(223,549,250,569),(323,611,348,626),(529,0,543,19),(548,4,562,24),(566,12,580,31)],
+              'SLAYT11': [(227,628,243,646),(284,636,301,654),(343,643,361,660),(424,655,446,675),(81,414,96,426),(42,451,55,466),(478,467,496,477)],
+              'SLAYT17': [(78,0,103,16),(119,0,150,12),(232,47,249,62),(132,72,155,90),(276,321,307,350),(160,343,210,380),(68,363,129,400),(347,295,375,327),(393,285,425,311),(432,276,470,297),(505,260,524,281),(536,251,555,270),(572,239,590,259),(365,438,392,466),(253,484,289,519),(512,457,531,491),(587,418,606,455),(530,574,560,606),(603,669,637,698),(460,647,487,678),(457,826,509,879),(681,555,718,582)]
+          }
+          gallery = {
+              'IMG_8966': (768,1010,[(447,315,484,348),(405,309,446,332),(246,778,300,831),(218,732,261,772),(191,684,222,719),(172,651,199,679),(153,598,178,626),(143,554,165,578),(120,519,143,548),(103,478,123,502)]),
+          }
+          # Product tin photos: price numerals only, retaining model name and barcode when possible.
+          products = {
+              'gl-pease-spark-plug': (210,114,333,153),
+              'gl-pease-ellipsis-flake': (257,153,333,202),
+              'gl-pease-sextant': (235,111,302,143),
+              'gl-pease-navigator': (309,139,393,175),
+              'gl-pease-quiet-nights': (193,144,317,172),
+              'warped-the-red-hunt': (164,120,286,156),
+              'warped-until-the-end': (218,152,352,193),
+              'warped-cloud-hopper': (225,99,330,131),
+              'warped-sarto': (208,91,325,129),
+              'warped-kings-stride': (192,104,310,129)
+          }
+          def redact(path, refw, refh, boxes):
+              with Image.open(path) as src:
+                  fmt=src.format
+                  im=ImageOps.exif_transpose(src).convert('RGB')
+              w,h=im.size
+              if abs(w/h-refw/refh) > .025:
+                  raise RuntimeError(f'Aspect mismatch: {path} {w}x{h} vs {refw}x{refh}')
+              for box in boxes:
+                  x1,y1,x2,y2=box
+                  x1=max(0,round(x1*w/refw)); x2=min(w,round(x2*w/refw))
+                  y1=max(0,round(y1*h/refh)); y2=min(h,round(y2*h/refh))
+                  if x2<=x1 or y2<=y1: raise ValueError(f'Invalid box for {path}')
+                  crop=im.crop((x1,y1,x2,y2))
+                  # Solid opaque cover uses the dominant light paper tone, rather than reversible blur.
+                  px=list(crop.getdata())
+                  ordered=sorted(px,key=lambda p: .2126*p[0]+.7152*p[1]+.0722*p[2])
+                  subset=ordered[len(ordered)*55//100:len(ordered)*85//100] or ordered
+                  color=tuple(round(sum(p[i] for p in subset)/len(subset)) for i in range(3))
+                  im.paste(color,(x1,y1,x2,y2))
+              options={'quality':92,'method':6} if fmt=='WEBP' else {'quality':95,'optimize':True} if fmt=='JPEG' else {'optimize':True}
+              im.save(path,format=fmt,**options)
+              with Image.open(path) as check:
+                  assert check.size==(w,h) and check.format==fmt
+                  check.verify()
+              print(f'{path}: {len(boxes)} regions, {w}x{h}')
+          for stem, boxes in hero.items():
+              paths=list(Path('assets/hero').glob(stem+'-*.webp'))
+              if len(paths)!=2: raise RuntimeError(f'Missing responsive copies for {stem}')
+              original=Path('assets')/(stem+'.png')
+              if original.is_file(): paths.append(original)
+              for p in paths: redact(p,768,1024,boxes)
+          for stem,(rw,rh,boxes) in gallery.items():
+              paths=list(Path('assets/responsive').glob(stem+'-*.webp'))+[Path(stem+'.webp'),Path(stem+'.jpeg')]
+              for p in paths: redact(p,rw,rh,boxes)
+          for stem,box in products.items():
+              redact(Path('assets/products')/(stem+'.webp'),640,640,[box])
+          PY
+      - name: Verify only raster image files changed
+        run: |
+          git diff --stat
+          python - <<'PY'
+          import subprocess
+          paths=subprocess.check_output(['git','diff','--name-only'],text=True).splitlines()
+          assert paths and all(p.lower().endswith(('.png','.webp','.jpeg')) for p in paths), paths
+          PY
+      - name: Commit preview assets to this branch only
+        run: |
+          test "$GITHUB_REF_NAME" = image-price-redaction
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- '*.webp' '*.png' '*.jpeg'
+          git commit -m 'Prepare price-redacted image assets for visual review'
+          git push origin HEAD:image-price-redaction
