@@ -794,3 +794,33 @@ button:focus-visible,a:focus-visible{outline:2px solid #f2eee8;outline-offset:5p
 /* Cohiba black panel: invert the dark wordmark while keeping red accents red. */
 .brand-logo-panel.cohiba-dark { background: #000; }
 .brand-logo-panel.cohiba-dark img { filter: url(#cohiba-dark-on-black); }
+
+/* Unified black backgrounds for every brand logo panel, including pending brands. */
+.brand-logo-panel,
+.brand-logo-panel.light,
+.brand-logo-panel.dark,
+.brand-logo-panel.wordmark-white,
+.brand-logo-panel.wordmark-black {
+  background-color: #000;
+  color: #f2eee8;
+}
+/* Dark monochrome wordmarks require a light treatment on the black theme. */
+.brand-logo-panel img:is([src*="alec-and-bradley.webp"], [src*="diesel.webp"], [src*="la-gloria-cubana.png"], [src*="ashton.png"]) {
+  filter: invert(1);
+}
+/* Rojas has white baked into the source image; invert that backdrop to black. */
+.brand-logo-panel img[src*="rojas_cigars__73078.original.jpg"] {
+  filter: grayscale(1) invert(1);
+}
+/* Retain the colored artwork and improve contrast for previously light-panel marks. */
+.brand-logo-panel img:is([src*="new-mercy-moto.webp"], [src*="punch.webp"], [src*="color-logo.svg"], [src*="montecristo.webp"]) {
+  filter: brightness(1.16);
+}
+.brand-logo-panel img:is([src*="macanudo.webp"], [src*="my-father.webp"]) {
+  filter: brightness(1.55);
+}
+.brand-logo-panel img[src*="el-rey-del-mundo.png"] { filter: brightness(1.3); }
+/* Remove the JPEG's white surround without shifting the red and gold wordmark. */
+.brand-logo-panel.wordmark-white img { filter: url(#remove-olmec-claro-bg) brightness(1.22); }
+/* The Drew Estate original has a blue square around its light crest. */
+.brand-logo-panel img[src*="host_de_logo.jpg"] { filter: grayscale(1) contrast(4); }
