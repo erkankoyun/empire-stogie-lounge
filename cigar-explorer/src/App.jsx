@@ -23,7 +23,7 @@ const BRANDS = [
 function BrandLogo({ brand }) {
   const [failed, setFailed] = useState(false);
   return (
-    <span className={`brand-logo-panel ${brand.tone === "dark" ? "dark" : "light"}`} aria-hidden="true">
+    <span className={`brand-logo-panel ${brand.tone === "dark" ? "dark" : "light"}${brand.logoStyle ? " " + brand.logoStyle : ""}`} aria-hidden="true">
       {(brand.logoUrl || brand.logo) && !failed ? (
         <img src={brand.logoUrl || `./assets/brands/${brand.logo}?v=20261128`} alt="" width="240" height="128" loading="lazy" decoding="async" onError={() => setFailed(true)}/>
       ) : <span className="brand-monogram">{brand.initials}</span>}

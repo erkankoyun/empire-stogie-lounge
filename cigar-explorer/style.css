@@ -756,3 +756,18 @@ button:focus-visible,a:focus-visible{outline:2px solid #f2eee8;outline-offset:5p
   border: 0 !important;
   outline: 0 !important;
 }
+
+/* Black brand panels and approved gold Padrón crest. */
+.brand-logo-panel.black-logo-panel,
+.brand-logo-panel.padron-gold {
+  background: #000;
+}
+.brand-logo-panel.padron-gold img {
+  height: 205%;
+  width: auto;
+  max-width: none;
+  flex-shrink: 0;
+  object-fit: contain;
+  clip-path: inset(0 1.9% 0 1.9%);
+  mix-blend-mode: screen;
+}

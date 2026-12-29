@@ -1,8 +1,8 @@
 // Catalog keys match product.brand; display names can include the brand's full name.
 export const BRAND_DEFINITIONS = [
-  { name: "OLIVA", accent: "#efc929", logo: "oliva.webp", tone: "dark" },
-  { name: "PADRÓN", accent: "#a88142", logoUrl: "https://padron.com/wp-content/uploads/2020/02/cropped-PadronLogoScript_W-3.png", tone: "dark" },
-  { name: "FOUNDATION", accent: "#d6aa3f", logo: "foundation.webp", tone: "light" },
+  { name: "OLIVA", accent: "#efc929", logo: "oliva.webp", tone: "dark", logoStyle: "black-logo-panel" },
+  { name: "PADRÓN", accent: "#a88142", logoUrl: "https://static.wixstatic.com/media/b44f70_b7a3d08f6036447b8a28e0ab7d9f5834~mv2.jpg/v1/fill/w_750%2Ch_1000%2Cal_c%2Cq_85/b44f70_b7a3d08f6036447b8a28e0ab7d9f5834~mv2.jpg", tone: "dark", logoStyle: "padron-gold" },
+  { name: "FOUNDATION", accent: "#d6aa3f", logo: "foundation.webp", tone: "dark", logoStyle: "black-logo-panel" },
   { name: "PLASENCIA", accent: "#d4a24b", logo: "plasencia.webp", tone: "dark" },
   { name: "PRIVADA CIGAR CLUB - LCA", displayName: "PRIVADA CIGAR CLUB – LCA", accent: "#c9a66b", logo: "privada-lca-wordmark.svg", tone: "dark" },
   { name: "COHIBA", accent: "#cf1235", logo: "cohiba.webp", tone: "light" },
