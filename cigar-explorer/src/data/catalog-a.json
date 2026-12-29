@@ -100,9 +100,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/wise-man-corojo-doble-corona-7-x-54.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -123,8 +123,17 @@
         "url": "https://foundationcigarcompany.com/the-wise-man-corojo/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/wise-man-corojo-doble-corona-7-x-54.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-wise-man-corojo/"
+      }
+    ],
+    "imageCaption": "The Wise Man Corojo · Doble Corona · 7 × 54",
     "facts": [
       [
         "01 / FORMAT",
@@ -174,7 +183,8 @@
         "https://foundationcigarcompany.com/the-wise-man-corojo/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -185,9 +195,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/wise-man-corojo-toro-6x52-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -208,8 +218,17 @@
         "url": "https://foundationcigarcompany.com/the-wise-man-corojo/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/wise-man-corojo-toro-6x52-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-wise-man-corojo/"
+      }
+    ],
+    "imageCaption": "The Wise Man Corojo · Toro · 6 × 52",
     "facts": [
       [
         "01 / FORMAT",
@@ -259,7 +278,8 @@
         "https://foundationcigarcompany.com/the-wise-man-corojo/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -270,9 +290,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/wise-man-corojo-robusto-5-1_2-x-50.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -293,8 +313,17 @@
         "url": "https://foundationcigarcompany.com/the-wise-man-corojo/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/wise-man-corojo-robusto-5-1_2-x-50.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-wise-man-corojo/"
+      }
+    ],
+    "imageCaption": "The Wise Man Corojo · Robusto · 5½ × 50",
     "facts": [
       [
         "01 / FORMAT",
@@ -344,7 +373,8 @@
         "https://foundationcigarcompany.com/the-wise-man-corojo/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -355,9 +385,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/wise-man-corojo-corona-5x48-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -378,8 +408,17 @@
         "url": "https://foundationcigarcompany.com/the-wise-man-corojo/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/wise-man-corojo-corona-5x48-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-wise-man-corojo/"
+      }
+    ],
+    "imageCaption": "The Wise Man Corojo · Corona · 5 × 48",
     "facts": [
       [
         "01 / FORMAT",
@@ -429,7 +468,8 @@
         "https://foundationcigarcompany.com/the-wise-man-corojo/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -440,9 +480,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/lancero-corojo.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Spice",
       "Cedar",
@@ -465,8 +505,17 @@
         "url": "https://foundationcigarcompany.com/wise-man-lancero/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/lancero-corojo.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/wise-man-lancero/"
+      }
+    ],
+    "imageCaption": "The Wise Man Corojo · Lancero · 7 × 40",
     "facts": [
       [
         "01 / FORMAT",
@@ -517,7 +566,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -528,9 +578,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/1-DB-Corona-7x54-new-wise-man-Maduro_.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -551,8 +601,17 @@
         "url": "https://foundationcigarcompany.com/the-wise-man-maduro/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/1-DB-Corona-7x54-new-wise-man-Maduro_.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-wise-man-maduro/"
+      }
+    ],
+    "imageCaption": "The Wise Man Maduro · Doble Corona · 7 × 54",
     "facts": [
       [
         "01 / FORMAT",
@@ -602,7 +661,8 @@
         "https://foundationcigarcompany.com/the-wise-man-maduro/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -613,9 +673,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/2-Toro-6-x-52-maduro-new-wise-man_.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -636,8 +696,17 @@
         "url": "https://foundationcigarcompany.com/the-wise-man-maduro/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/2-Toro-6-x-52-maduro-new-wise-man_.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-wise-man-maduro/"
+      }
+    ],
+    "imageCaption": "The Wise Man Maduro · Toro · 6 × 52",
     "facts": [
       [
         "01 / FORMAT",
@@ -687,7 +756,8 @@
         "https://foundationcigarcompany.com/the-wise-man-maduro/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -698,9 +768,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/3-Robusto-5-1_2x50-new-wise-man_.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -721,8 +791,17 @@
         "url": "https://foundationcigarcompany.com/the-wise-man-maduro/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/3-Robusto-5-1_2x50-new-wise-man_.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-wise-man-maduro/"
+      }
+    ],
+    "imageCaption": "The Wise Man Maduro · Robusto · 5½ × 50",
     "facts": [
       [
         "01 / FORMAT",
@@ -772,7 +851,8 @@
         "https://foundationcigarcompany.com/the-wise-man-maduro/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -783,9 +863,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/4-Corona-5-x-48-maduro-new-wise-man_.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -806,8 +886,17 @@
         "url": "https://foundationcigarcompany.com/the-wise-man-maduro/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/4-Corona-5-x-48-maduro-new-wise-man_.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-wise-man-maduro/"
+      }
+    ],
+    "imageCaption": "The Wise Man Maduro · Corona · 5 × 48",
     "facts": [
       [
         "01 / FORMAT",
@@ -857,7 +946,8 @@
         "https://foundationcigarcompany.com/the-wise-man-maduro/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -868,9 +958,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/lancero-maduro_.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Cocoa",
       "Espresso",
@@ -893,8 +983,17 @@
         "url": "https://foundationcigarcompany.com/wise-man-lancero/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/lancero-maduro_.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/wise-man-lancero/"
+      }
+    ],
+    "imageCaption": "The Wise Man Maduro · Lancero · 7 × 40",
     "facts": [
       [
         "01 / FORMAT",
@@ -945,7 +1044,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -956,9 +1056,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Lancero-7x-40.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -979,8 +1079,17 @@
         "url": "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Lancero-7x-40.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/"
+      }
+    ],
+    "imageCaption": "The Tabernacle CT Broadleaf · Lancero · 7 × 40",
     "facts": [
       [
         "01 / FORMAT",
@@ -1030,7 +1139,8 @@
         "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -1041,9 +1151,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Doble-Corona-7x54-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -1064,8 +1174,17 @@
         "url": "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Doble-Corona-7x54-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/"
+      }
+    ],
+    "imageCaption": "The Tabernacle CT Broadleaf · Doble Corona · 7 × 54",
     "facts": [
       [
         "01 / FORMAT",
@@ -1115,7 +1234,8 @@
         "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -1126,9 +1246,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Toro-6x52-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -1149,8 +1269,17 @@
         "url": "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Toro-6x52-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/"
+      }
+    ],
+    "imageCaption": "The Tabernacle CT Broadleaf · Toro · 6 × 52",
     "facts": [
       [
         "01 / FORMAT",
@@ -1200,7 +1329,8 @@
         "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -1211,9 +1341,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Corona-5-1_4-x-46.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -1234,8 +1364,17 @@
         "url": "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Corona-5-1_4-x-46.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/"
+      }
+    ],
+    "imageCaption": "The Tabernacle CT Broadleaf · Corona · 5¼ × 46",
     "facts": [
       [
         "01 / FORMAT",
@@ -1285,7 +1424,8 @@
         "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -1296,9 +1436,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Robusto-5x50-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -1319,8 +1459,17 @@
         "url": "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Robusto-5x50-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/"
+      }
+    ],
+    "imageCaption": "The Tabernacle CT Broadleaf · Robusto · 5 × 50",
     "facts": [
       [
         "01 / FORMAT",
@@ -1370,7 +1519,8 @@
         "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -1381,9 +1531,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Torpedo-4-1_2-x-52.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -1404,8 +1554,17 @@
         "url": "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Torpedo-4-1_2-x-52.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/"
+      }
+    ],
+    "imageCaption": "The Tabernacle CT Broadleaf · Torpedo · 4½ × 52",
     "facts": [
       [
         "01 / FORMAT",
@@ -1455,7 +1614,8 @@
         "https://foundationcigarcompany.com/the-tabernacle-ct-broadleaf/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -1466,9 +1626,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/Lancero-7x-40.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Cedar",
       "Spice",
@@ -1492,8 +1652,17 @@
         "url": "https://foundationcigarcompany.com/tabernacle-havana-seed-ct-142/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/Lancero-7x-40.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/tabernacle-havana-seed-ct-142/"
+      }
+    ],
+    "imageCaption": "The Tabernacle Havana Seed CT No. 142 · Lancero · 7 × 40",
     "facts": [
       [
         "01 / FORMAT",
@@ -1544,7 +1713,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -1555,9 +1725,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/tab-havana-seed-142-Doble-Corona-7x54-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Cedar",
       "Spice",
@@ -1581,8 +1751,17 @@
         "url": "https://foundationcigarcompany.com/tabernacle-havana-seed-ct-142/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/tab-havana-seed-142-Doble-Corona-7x54-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/tabernacle-havana-seed-ct-142/"
+      }
+    ],
+    "imageCaption": "The Tabernacle Havana Seed CT No. 142 · Doble Corona · 7 × 54",
     "facts": [
       [
         "01 / FORMAT",
@@ -1633,7 +1812,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -1644,9 +1824,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/tab-havana-seed-142-Toro-6x52-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Cedar",
       "Spice",
@@ -1670,8 +1850,17 @@
         "url": "https://foundationcigarcompany.com/tabernacle-havana-seed-ct-142/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/tab-havana-seed-142-Toro-6x52-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/tabernacle-havana-seed-ct-142/"
+      }
+    ],
+    "imageCaption": "The Tabernacle Havana Seed CT No. 142 · Toro · 6 × 52",
     "facts": [
       [
         "01 / FORMAT",
@@ -1722,7 +1911,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -1733,9 +1923,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/tab-havana-seed-142-Corona-5-1_4-x-46.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Cedar",
       "Spice",
@@ -1759,8 +1949,17 @@
         "url": "https://foundationcigarcompany.com/tabernacle-havana-seed-ct-142/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/tab-havana-seed-142-Corona-5-1_4-x-46.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/tabernacle-havana-seed-ct-142/"
+      }
+    ],
+    "imageCaption": "The Tabernacle Havana Seed CT No. 142 · Corona · 5¼ × 46",
     "facts": [
       [
         "01 / FORMAT",
@@ -1811,7 +2010,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -1822,9 +2022,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/tab-havana-seed-142-Robusto-5x50-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Cedar",
       "Spice",
@@ -1848,8 +2048,17 @@
         "url": "https://foundationcigarcompany.com/tabernacle-havana-seed-ct-142/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/tab-havana-seed-142-Robusto-5x50-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/tabernacle-havana-seed-ct-142/"
+      }
+    ],
+    "imageCaption": "The Tabernacle Havana Seed CT No. 142 · Robusto · 5 × 50",
     "facts": [
       [
         "01 / FORMAT",
@@ -1900,7 +2109,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -1911,9 +2121,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/tab-ct-Broadleaf-david-5-x-54-perfecto.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -1934,8 +2144,17 @@
         "url": "https://foundationcigarcompany.com/tabernacle-david-and-goliath/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/tab-ct-Broadleaf-david-5-x-54-perfecto.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/tabernacle-david-and-goliath/"
+      }
+    ],
+    "imageCaption": "The Tabernacle David & Goliath CT Broadleaf · David · 5 × 54",
     "facts": [
       [
         "01 / FORMAT",
@@ -1985,7 +2204,8 @@
         "https://foundationcigarcompany.com/tabernacle-david-and-goliath/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -1996,9 +2216,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/tab-ct-broadleaf-goliath-5-x-58-perfecto_.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -2019,8 +2239,17 @@
         "url": "https://foundationcigarcompany.com/tabernacle-david-and-goliath/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/tab-ct-broadleaf-goliath-5-x-58-perfecto_.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/tabernacle-david-and-goliath/"
+      }
+    ],
+    "imageCaption": "The Tabernacle David & Goliath CT Broadleaf · Goliath · 5 × 58",
     "facts": [
       [
         "01 / FORMAT",
@@ -2070,7 +2299,8 @@
         "https://foundationcigarcompany.com/tabernacle-david-and-goliath/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -2081,9 +2311,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/tab-havana-seed-142-David-5-x-54-perfecto.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -2104,8 +2334,17 @@
         "url": "https://foundationcigarcompany.com/tabernacle-david-and-goliath/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/tab-havana-seed-142-David-5-x-54-perfecto.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/tabernacle-david-and-goliath/"
+      }
+    ],
+    "imageCaption": "The Tabernacle David & Goliath Havana Seed CT No. 142 · David · 5 × 54",
     "facts": [
       [
         "01 / FORMAT",
@@ -2155,7 +2394,8 @@
         "https://foundationcigarcompany.com/tabernacle-david-and-goliath/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -2166,9 +2406,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/tab-havanna-seed-142-goliath-5x58-perfecto.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -2189,8 +2429,17 @@
         "url": "https://foundationcigarcompany.com/tabernacle-david-and-goliath/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/tab-havanna-seed-142-goliath-5x58-perfecto.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/tabernacle-david-and-goliath/"
+      }
+    ],
+    "imageCaption": "The Tabernacle David & Goliath Havana Seed CT No. 142 · Goliath · 5 × 58",
     "facts": [
       [
         "01 / FORMAT",
@@ -2240,7 +2489,8 @@
         "https://foundationcigarcompany.com/tabernacle-david-and-goliath/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -2251,9 +2501,9 @@
     "handmade": "Not disclosed",
     "shape": "Perfecto",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/knight-commander-cigar-update_.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -2274,8 +2524,17 @@
         "url": "https://foundationcigarcompany.com/knight-commander/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/knight-commander-cigar-update_.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/knight-commander/"
+      }
+    ],
+    "imageCaption": "The Tabernacle Knight Commander · Perfecto · 6¾ × 52",
     "facts": [
       [
         "01 / FORMAT",
@@ -2325,7 +2584,8 @@
         "https://foundationcigarcompany.com/knight-commander/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -2336,9 +2596,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/DSC00513.jpg",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Official Olmec Claro gallery photograph; exact vitola is not identified by the manufacturer.",
     "flavors": [
       "Cacao",
       "Espresso",
@@ -2361,8 +2621,17 @@
         "url": "https://foundationcigarcompany.com/olmec/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Official Olmec Claro product gallery photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/DSC00513.jpg"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/olmec/"
+      }
+    ],
+    "imageCaption": "Olmec Claro — official series gallery image; pictured size may vary.",
     "facts": [
       [
         "01 / FORMAT",
@@ -2424,9 +2693,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/DSC00513.jpg",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Official Olmec Claro gallery photograph; exact vitola is not identified by the manufacturer.",
     "flavors": [
       "Cacao",
       "Espresso",
@@ -2449,8 +2718,17 @@
         "url": "https://foundationcigarcompany.com/olmec/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Official Olmec Claro product gallery photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/DSC00513.jpg"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/olmec/"
+      }
+    ],
+    "imageCaption": "Olmec Claro — official series gallery image; pictured size may vary.",
     "facts": [
       [
         "01 / FORMAT",
@@ -2512,9 +2790,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/DSC00513.jpg",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Official Olmec Claro gallery photograph; exact vitola is not identified by the manufacturer.",
     "flavors": [
       "Cacao",
       "Espresso",
@@ -2537,8 +2815,17 @@
         "url": "https://foundationcigarcompany.com/olmec/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Official Olmec Claro product gallery photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/DSC00513.jpg"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/olmec/"
+      }
+    ],
+    "imageCaption": "Olmec Claro — official series gallery image; pictured size may vary.",
     "facts": [
       [
         "01 / FORMAT",
@@ -2600,9 +2887,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/DSC00513.jpg",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Official Olmec Claro gallery photograph; exact vitola is not identified by the manufacturer.",
     "flavors": [
       "Cacao",
       "Espresso",
@@ -2625,8 +2912,17 @@
         "url": "https://foundationcigarcompany.com/olmec/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Official Olmec Claro product gallery photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/DSC00513.jpg"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/olmec/"
+      }
+    ],
+    "imageCaption": "Olmec Claro — official series gallery image; pictured size may vary.",
     "facts": [
       [
         "01 / FORMAT",
@@ -2688,9 +2984,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/DSC00513.jpg",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Official Olmec Claro gallery photograph; exact vitola is not identified by the manufacturer.",
     "flavors": [
       "Cacao",
       "Espresso",
@@ -2713,8 +3009,17 @@
         "url": "https://foundationcigarcompany.com/olmec/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Official Olmec Claro product gallery photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/DSC00513.jpg"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/olmec/"
+      }
+    ],
+    "imageCaption": "Olmec Claro — official series gallery image; pictured size may vary.",
     "facts": [
       [
         "01 / FORMAT",
@@ -2776,9 +3081,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/olmecmaduro-doble-corona-7x54-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Cacao",
       "Espresso",
@@ -2801,8 +3106,17 @@
         "url": "https://foundationcigarcompany.com/olmec/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/olmecmaduro-doble-corona-7x54-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/olmec/"
+      }
+    ],
+    "imageCaption": "Olmec Maduro · Doble Corona · 7 × 54",
     "facts": [
       [
         "01 / FORMAT",
@@ -2853,7 +3167,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -2864,9 +3179,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/olmecmaduro-Grande-6x60-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Cacao",
       "Espresso",
@@ -2889,8 +3204,17 @@
         "url": "https://foundationcigarcompany.com/olmec/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/olmecmaduro-Grande-6x60-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/olmec/"
+      }
+    ],
+    "imageCaption": "Olmec Maduro · Grande · 6 × 60",
     "facts": [
       [
         "01 / FORMAT",
@@ -2941,7 +3265,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -2952,9 +3277,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/olmecmaduro-Toro-6x52-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Cacao",
       "Espresso",
@@ -2977,8 +3302,17 @@
         "url": "https://foundationcigarcompany.com/olmec/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/olmecmaduro-Toro-6x52-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/olmec/"
+      }
+    ],
+    "imageCaption": "Olmec Maduro · Toro · 6 × 52",
     "facts": [
       [
         "01 / FORMAT",
@@ -3029,7 +3363,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -3040,9 +3375,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/olmecmaduro-corona-gorda-5-1_2-x-48.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Cacao",
       "Espresso",
@@ -3065,8 +3400,17 @@
         "url": "https://foundationcigarcompany.com/olmec/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/olmecmaduro-corona-gorda-5-1_2-x-48.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/olmec/"
+      }
+    ],
+    "imageCaption": "Olmec Maduro · Corona Gorda · 5½ × 48",
     "facts": [
       [
         "01 / FORMAT",
@@ -3117,7 +3461,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -3128,9 +3473,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/olmecmaduro-robusto-5x50-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Cacao",
       "Espresso",
@@ -3153,8 +3498,17 @@
         "url": "https://foundationcigarcompany.com/olmec/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/02/olmecmaduro-robusto-5x50-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/olmec/"
+      }
+    ],
+    "imageCaption": "Olmec Maduro · Robusto · 5 × 50",
     "facts": [
       [
         "01 / FORMAT",
@@ -3205,7 +3559,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -3216,9 +3571,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/aksum-Doble-Corona-7-x-54_.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Official Aksum photograph for the selected format; the manufacturer does not identify the wrapper shade in this image.",
     "flavors": [
       "Not disclosed"
     ],
@@ -3239,8 +3594,17 @@
         "url": "https://foundationcigarcompany.com/aksum/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Official Aksum format photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/aksum-Doble-Corona-7-x-54_.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/aksum/"
+      }
+    ],
+    "imageCaption": "Aksum · Doble Corona · 7 × 54 (wrapper shade not specified)",
     "facts": [
       [
         "01 / FORMAT",
@@ -3290,7 +3654,8 @@
         "https://foundationcigarcompany.com/aksum/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -3301,9 +3666,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Aksum-Toro-6x52-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Official Aksum photograph for the selected format; the manufacturer does not identify the wrapper shade in this image.",
     "flavors": [
       "Not disclosed"
     ],
@@ -3324,8 +3689,17 @@
         "url": "https://foundationcigarcompany.com/aksum/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Official Aksum format photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Aksum-Toro-6x52-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/aksum/"
+      }
+    ],
+    "imageCaption": "Aksum · Toro · 6 × 52 (wrapper shade not specified)",
     "facts": [
       [
         "01 / FORMAT",
@@ -3375,7 +3749,8 @@
         "https://foundationcigarcompany.com/aksum/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -3386,9 +3761,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Aksum-corona-gorda-5-1_2-x-50.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Official Aksum photograph for the selected format; the manufacturer does not identify the wrapper shade in this image.",
     "flavors": [
       "Not disclosed"
     ],
@@ -3409,8 +3784,17 @@
         "url": "https://foundationcigarcompany.com/aksum/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Official Aksum format photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Aksum-corona-gorda-5-1_2-x-50.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/aksum/"
+      }
+    ],
+    "imageCaption": "Aksum · Corona Gorda · 5½ × 48 (wrapper shade not specified)",
     "facts": [
       [
         "01 / FORMAT",
@@ -3460,7 +3844,8 @@
         "https://foundationcigarcompany.com/aksum/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -3471,9 +3856,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Aksum-Robusto-5x50-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Official Aksum photograph for the selected format; the manufacturer does not identify the wrapper shade in this image.",
     "flavors": [
       "Not disclosed"
     ],
@@ -3494,8 +3879,17 @@
         "url": "https://foundationcigarcompany.com/aksum/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Official Aksum format photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Aksum-Robusto-5x50-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/aksum/"
+      }
+    ],
+    "imageCaption": "Aksum · Robusto · 5 × 50 (wrapper shade not specified)",
     "facts": [
       [
         "01 / FORMAT",
@@ -3545,7 +3939,8 @@
         "https://foundationcigarcompany.com/aksum/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -3556,9 +3951,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/aksum-Doble-Corona-7-x-54_.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Official Aksum photograph for the selected format; the manufacturer does not identify the wrapper shade in this image.",
     "flavors": [
       "Not disclosed"
     ],
@@ -3579,8 +3974,17 @@
         "url": "https://foundationcigarcompany.com/aksum/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Official Aksum format photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/aksum-Doble-Corona-7-x-54_.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/aksum/"
+      }
+    ],
+    "imageCaption": "Aksum · Doble Corona · 7 × 54 (wrapper shade not specified)",
     "facts": [
       [
         "01 / FORMAT",
@@ -3630,7 +4034,8 @@
         "https://foundationcigarcompany.com/aksum/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -3641,9 +4046,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Aksum-Toro-6x52-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Official Aksum photograph for the selected format; the manufacturer does not identify the wrapper shade in this image.",
     "flavors": [
       "Not disclosed"
     ],
@@ -3664,8 +4069,17 @@
         "url": "https://foundationcigarcompany.com/aksum/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Official Aksum format photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Aksum-Toro-6x52-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/aksum/"
+      }
+    ],
+    "imageCaption": "Aksum · Toro · 6 × 52 (wrapper shade not specified)",
     "facts": [
       [
         "01 / FORMAT",
@@ -3715,7 +4129,8 @@
         "https://foundationcigarcompany.com/aksum/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -3726,9 +4141,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Aksum-corona-gorda-5-1_2-x-50.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Official Aksum photograph for the selected format; the manufacturer does not identify the wrapper shade in this image.",
     "flavors": [
       "Not disclosed"
     ],
@@ -3749,8 +4164,17 @@
         "url": "https://foundationcigarcompany.com/aksum/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Official Aksum format photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Aksum-corona-gorda-5-1_2-x-50.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/aksum/"
+      }
+    ],
+    "imageCaption": "Aksum · Corona Gorda · 5½ × 48 (wrapper shade not specified)",
     "facts": [
       [
         "01 / FORMAT",
@@ -3800,7 +4224,8 @@
         "https://foundationcigarcompany.com/aksum/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -3811,9 +4236,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Aksum-Robusto-5x50-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Official Aksum photograph for the selected format; the manufacturer does not identify the wrapper shade in this image.",
     "flavors": [
       "Not disclosed"
     ],
@@ -3834,8 +4259,17 @@
         "url": "https://foundationcigarcompany.com/aksum/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Official Aksum format photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/Aksum-Robusto-5x50-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/aksum/"
+      }
+    ],
+    "imageCaption": "Aksum · Robusto · 5 × 50 (wrapper shade not specified)",
     "facts": [
       [
         "01 / FORMAT",
@@ -3885,7 +4319,8 @@
         "https://foundationcigarcompany.com/aksum/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -3896,9 +4331,9 @@
     "handmade": true,
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/01/highclere-castle-edwardian-churchill-7-x-48.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Pepper",
       "Citrus",
@@ -3921,8 +4356,17 @@
         "url": "https://foundationcigarcompany.com/highclere-castle-edwardian/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/01/highclere-castle-edwardian-churchill-7-x-48.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/highclere-castle-edwardian/"
+      }
+    ],
+    "imageCaption": "Highclere Castle Edwardian · Churchill · 7 × 48",
     "facts": [
       [
         "01 / FORMAT",
@@ -3973,7 +4417,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -3984,9 +4429,9 @@
     "handmade": true,
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/01/highclere-castle-edwardian-Toro-6x52-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Pepper",
       "Citrus",
@@ -4009,8 +4454,17 @@
         "url": "https://foundationcigarcompany.com/highclere-castle-edwardian/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/01/highclere-castle-edwardian-Toro-6x52-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/highclere-castle-edwardian/"
+      }
+    ],
+    "imageCaption": "Highclere Castle Edwardian · Toro · 6 × 52",
     "facts": [
       [
         "01 / FORMAT",
@@ -4061,7 +4515,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -4072,9 +4527,9 @@
     "handmade": true,
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/01/highclere-castle-edwardian-Corona-5-1_2-x-46-NUEVO.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Pepper",
       "Citrus",
@@ -4097,8 +4552,17 @@
         "url": "https://foundationcigarcompany.com/highclere-castle-edwardian/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/01/highclere-castle-edwardian-Corona-5-1_2-x-46-NUEVO.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/highclere-castle-edwardian/"
+      }
+    ],
+    "imageCaption": "Highclere Castle Edwardian · Corona · 5½ × 46",
     "facts": [
       [
         "01 / FORMAT",
@@ -4149,7 +4613,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -4160,9 +4625,9 @@
     "handmade": true,
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/01/highclere-castle-edwardian-Robusto-5x50-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Pepper",
       "Citrus",
@@ -4185,8 +4650,17 @@
         "url": "https://foundationcigarcompany.com/highclere-castle-edwardian/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/01/highclere-castle-edwardian-Robusto-5x50-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/highclere-castle-edwardian/"
+      }
+    ],
+    "imageCaption": "Highclere Castle Edwardian · Robusto · 5 × 50",
     "facts": [
       [
         "01 / FORMAT",
@@ -4237,7 +4711,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -4248,9 +4723,9 @@
     "handmade": true,
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/01/highclere-castle-edwardian-PETIT-Corona-5x42-2.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Pepper",
       "Citrus",
@@ -4273,8 +4748,17 @@
         "url": "https://foundationcigarcompany.com/highclere-castle-edwardian/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/01/highclere-castle-edwardian-PETIT-Corona-5x42-2.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/highclere-castle-edwardian/"
+      }
+    ],
+    "imageCaption": "Highclere Castle Edwardian · Petit Corona · 5 × 42",
     "facts": [
       [
         "01 / FORMAT",
@@ -4325,7 +4809,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -4336,9 +4821,9 @@
     "handmade": true,
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/highclere-castle-victorian-churchill-7x48-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -4359,8 +4844,17 @@
         "url": "https://foundationcigarcompany.com/highclere-castle-victorian/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/highclere-castle-victorian-churchill-7x48-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/highclere-castle-victorian/"
+      }
+    ],
+    "imageCaption": "Highclere Castle Victorian · Churchill · 7 × 48",
     "facts": [
       [
         "01 / FORMAT",
@@ -4410,7 +4904,8 @@
         "https://foundationcigarcompany.com/highclere-castle-victorian/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -4421,9 +4916,9 @@
     "handmade": true,
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/highclere-castle-victorian-toro-6-x-52.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -4444,8 +4939,17 @@
         "url": "https://foundationcigarcompany.com/highclere-castle-victorian/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/highclere-castle-victorian-toro-6-x-52.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/highclere-castle-victorian/"
+      }
+    ],
+    "imageCaption": "Highclere Castle Victorian · Toro · 6 × 52",
     "facts": [
       [
         "01 / FORMAT",
@@ -4495,7 +4999,8 @@
         "https://foundationcigarcompany.com/highclere-castle-victorian/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -4506,9 +5011,9 @@
     "handmade": true,
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/highclere-caslte-vicrtorian-corona-5-1_2-x-46.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -4529,8 +5034,17 @@
         "url": "https://foundationcigarcompany.com/highclere-castle-victorian/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/highclere-caslte-vicrtorian-corona-5-1_2-x-46.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/highclere-castle-victorian/"
+      }
+    ],
+    "imageCaption": "Highclere Castle Victorian · Corona · 5½ × 46",
     "facts": [
       [
         "01 / FORMAT",
@@ -4580,7 +5094,8 @@
         "https://foundationcigarcompany.com/highclere-castle-victorian/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -4591,9 +5106,9 @@
     "handmade": true,
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/highclere-castle-victorian-robusto-5x50-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -4614,8 +5129,17 @@
         "url": "https://foundationcigarcompany.com/highclere-castle-victorian/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/highclere-castle-victorian-robusto-5x50-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/highclere-castle-victorian/"
+      }
+    ],
+    "imageCaption": "Highclere Castle Victorian · Robusto · 5 × 50",
     "facts": [
       [
         "01 / FORMAT",
@@ -4665,7 +5189,8 @@
         "https://foundationcigarcompany.com/highclere-castle-victorian/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -4676,9 +5201,9 @@
     "handmade": true,
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/highclere-castle-petit-corona-5-x-42.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -4699,8 +5224,17 @@
         "url": "https://foundationcigarcompany.com/highclere-castle-victorian/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/highclere-castle-petit-corona-5-x-42.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/highclere-castle-victorian/"
+      }
+    ],
+    "imageCaption": "Highclere Castle Victorian · Petit Corona · 5 × 42",
     "facts": [
       [
         "01 / FORMAT",
@@ -4750,7 +5284,8 @@
         "https://foundationcigarcompany.com/highclere-castle-victorian/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -4761,9 +5296,9 @@
     "handmade": "Not disclosed",
     "shape": "Perfecto",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/highclere-castle-senetjer-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -4784,8 +5319,17 @@
         "url": "https://foundationcigarcompany.com/senetjer/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/highclere-castle-senetjer-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/senetjer/"
+      }
+    ],
+    "imageCaption": "Highclere Castle Senetjer · Perfecto · 6¾ × 52",
     "facts": [
       [
         "01 / FORMAT",
@@ -4835,7 +5379,8 @@
         "https://foundationcigarcompany.com/senetjer/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -4846,9 +5391,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charteroak-ct-broadleaf-lonsdale-6-1_4-x-42.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Earth",
       "Sweetness"
@@ -4870,8 +5415,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-ct-broadleaf/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charteroak-ct-broadleaf-lonsdale-6-1_4-x-42.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-ct-broadleaf/"
+      }
+    ],
+    "imageCaption": "Charter Oak CT Broadleaf · Lonsdale · 6¼ × 46",
     "facts": [
       [
         "01 / FORMAT",
@@ -4922,7 +5476,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -4933,9 +5488,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ctbroadleaf-6x60-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Earth",
       "Sweetness"
@@ -4957,8 +5512,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-ct-broadleaf/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ctbroadleaf-6x60-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-ct-broadleaf/"
+      }
+    ],
+    "imageCaption": "Charter Oak CT Broadleaf · Grande · 6 × 60",
     "facts": [
       [
         "01 / FORMAT",
@@ -5009,7 +5573,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -5020,9 +5585,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ctbroadleaf-toro-6-x-52.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Earth",
       "Sweetness"
@@ -5044,8 +5609,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-ct-broadleaf/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ctbroadleaf-toro-6-x-52.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-ct-broadleaf/"
+      }
+    ],
+    "imageCaption": "Charter Oak CT Broadleaf · Toro · 6 × 52",
     "facts": [
       [
         "01 / FORMAT",
@@ -5096,7 +5670,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -5107,9 +5682,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ct-broadleaf-PT-Corona-5-1_4-x-42-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Earth",
       "Sweetness"
@@ -5131,8 +5706,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-ct-broadleaf/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ct-broadleaf-PT-Corona-5-1_4-x-42-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-ct-broadleaf/"
+      }
+    ],
+    "imageCaption": "Charter Oak CT Broadleaf · Petit Corona · 5¼ × 42",
     "facts": [
       [
         "01 / FORMAT",
@@ -5183,7 +5767,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -5194,9 +5779,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ct-broadleaf-Rothschild-4-1_2-x-50-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Earth",
       "Sweetness"
@@ -5218,8 +5803,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-ct-broadleaf/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ct-broadleaf-Rothschild-4-1_2-x-50-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-ct-broadleaf/"
+      }
+    ],
+    "imageCaption": "Charter Oak CT Broadleaf · Rothschild · 4½ × 50",
     "facts": [
       [
         "01 / FORMAT",
@@ -5270,7 +5864,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -5281,9 +5876,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-habanoLonsdale-6-1_4-x-42.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Spice"
     ],
@@ -5304,8 +5899,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-habano/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-habanoLonsdale-6-1_4-x-42.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-habano/"
+      }
+    ],
+    "imageCaption": "Charter Oak Habano · Lonsdale · 6¼ × 46",
     "facts": [
       [
         "01 / FORMAT",
@@ -5356,7 +5960,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -5367,9 +5972,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-habano-Grande-6x60-2.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Spice"
     ],
@@ -5390,8 +5995,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-habano/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-habano-Grande-6x60-2.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-habano/"
+      }
+    ],
+    "imageCaption": "Charter Oak Habano · Grande · 6 × 60",
     "facts": [
       [
         "01 / FORMAT",
@@ -5442,7 +6056,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -5453,9 +6068,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-habano-Toro-6x52-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Spice"
     ],
@@ -5476,8 +6091,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-habano/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-habano-Toro-6x52-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-habano/"
+      }
+    ],
+    "imageCaption": "Charter Oak Habano · Toro · 6 × 52",
     "facts": [
       [
         "01 / FORMAT",
@@ -5528,7 +6152,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -5539,9 +6164,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-torpedo-6x52-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Spice"
     ],
@@ -5562,8 +6187,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-habano/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-torpedo-6x52-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-habano/"
+      }
+    ],
+    "imageCaption": "Charter Oak Habano · Torpedo · 6 × 52",
     "facts": [
       [
         "01 / FORMAT",
@@ -5614,7 +6248,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -5625,9 +6260,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-pt-corona-5-1_4-x-42.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Spice"
     ],
@@ -5648,8 +6283,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-habano/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-pt-corona-5-1_4-x-42.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-habano/"
+      }
+    ],
+    "imageCaption": "Charter Oak Habano · Petit Corona · 5¼ × 42",
     "facts": [
       [
         "01 / FORMAT",
@@ -5700,7 +6344,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -5711,9 +6356,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-habano-Rothschild4-1_2-x-50.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Spice"
     ],
@@ -5734,8 +6379,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-habano/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-habano-Rothschild4-1_2-x-50.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-habano/"
+      }
+    ],
+    "imageCaption": "Charter Oak Habano · Rothschild · 4½ × 50",
     "facts": [
       [
         "01 / FORMAT",
@@ -5786,7 +6440,8 @@
         "Manufacturer specifications"
       ]
     ],
-    "flavorSource": "Manufacturer-published description"
+    "flavorSource": "Manufacturer-published description",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -5797,9 +6452,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ct-shade-lonsdale-6-1_4-x-42.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -5820,8 +6475,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-ct-shade/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ct-shade-lonsdale-6-1_4-x-42.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-ct-shade/"
+      }
+    ],
+    "imageCaption": "Charter Oak CT Shade · Lonsdale · 6¼ × 46",
     "facts": [
       [
         "01 / FORMAT",
@@ -5871,7 +6535,8 @@
         "https://foundationcigarcompany.com/charter-oak-ct-shade/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -5882,9 +6547,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ct-shade-grande-6x60-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -5905,8 +6570,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-ct-shade/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ct-shade-grande-6x60-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-ct-shade/"
+      }
+    ],
+    "imageCaption": "Charter Oak CT Shade · Grande · 6 × 60",
     "facts": [
       [
         "01 / FORMAT",
@@ -5956,7 +6630,8 @@
         "https://foundationcigarcompany.com/charter-oak-ct-shade/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -5967,9 +6642,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ct-shade-toro-6x52-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -5990,8 +6665,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-ct-shade/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ct-shade-toro-6x52-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-ct-shade/"
+      }
+    ],
+    "imageCaption": "Charter Oak CT Shade · Toro · 6 × 52",
     "facts": [
       [
         "01 / FORMAT",
@@ -6041,7 +6725,8 @@
         "https://foundationcigarcompany.com/charter-oak-ct-shade/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -6052,9 +6737,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ct-shade-PT-Corona-5-1_4-x-42.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -6075,8 +6760,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-ct-shade/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ct-shade-PT-Corona-5-1_4-x-42.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-ct-shade/"
+      }
+    ],
+    "imageCaption": "Charter Oak CT Shade · Petit Corona · 5¼ × 42",
     "facts": [
       [
         "01 / FORMAT",
@@ -6126,7 +6820,8 @@
         "https://foundationcigarcompany.com/charter-oak-ct-shade/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -6137,9 +6832,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ct-shade-rothschild-4-1_2-x-50.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -6160,8 +6855,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-ct-shade/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-ct-shade-rothschild-4-1_2-x-50.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-ct-shade/"
+      }
+    ],
+    "imageCaption": "Charter Oak CT Shade · Rothschild · 4½ × 50",
     "facts": [
       [
         "01 / FORMAT",
@@ -6211,7 +6915,8 @@
         "https://foundationcigarcompany.com/charter-oak-ct-shade/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -6222,9 +6927,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-pegnataro-5-1_2-x-48.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -6245,8 +6950,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-especiales/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-pegnataro-5-1_2-x-48.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-especiales/"
+      }
+    ],
+    "imageCaption": "Charter Oak Especiales Pegnataro · Pegnataro · 5½ × 48",
     "facts": [
       [
         "01 / FORMAT",
@@ -6296,7 +7010,8 @@
         "https://foundationcigarcompany.com/charter-oak-especiales/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -6307,9 +7022,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-Pasquale-5-1_2-x-48.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -6330,8 +7045,17 @@
         "url": "https://foundationcigarcompany.com/charter-oak-especiales/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/charter-oak-Pasquale-5-1_2-x-48.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/charter-oak-especiales/"
+      }
+    ],
+    "imageCaption": "Charter Oak Especiales Pasquale · Pasquale · 5½ × 48",
     "facts": [
       [
         "01 / FORMAT",
@@ -6381,7 +7105,8 @@
         "https://foundationcigarcompany.com/charter-oak-especiales/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -6392,9 +7117,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/the-upsetters-rocksteady-7x48-ct-shade_.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -6414,8 +7139,18 @@
         "url": "https://foundationcigarcompany.com/the-upsetters/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo"
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/the-upsetters-rocksteady-7x48-ct-shade_.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-upsetters/"
+      }
+    ],
+    "imageCaption": "The Upsetters · Rock Steady · 7 × 48",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -6426,9 +7161,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/the-upsetters-Zola-6x52-ct-broadleaf-1.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -6448,8 +7183,18 @@
         "url": "https://foundationcigarcompany.com/the-upsetters/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo"
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/the-upsetters-Zola-6x52-ct-broadleaf-1.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-upsetters/"
+      }
+    ],
+    "imageCaption": "The Upsetters · Zola · 6 × 52",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -6460,9 +7205,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/the-upsetters-original-rude-boy-6x60-ct-broadleaf.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -6482,8 +7227,18 @@
         "url": "https://foundationcigarcompany.com/the-upsetters/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo"
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/the-upsetters-original-rude-boy-6x60-ct-broadleaf.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-upsetters/"
+      }
+    ],
+    "imageCaption": "The Upsetters · Original Rude Boy · 6 × 60",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -6494,9 +7249,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/the-upsetters-django-5x54-sumattra.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -6516,8 +7271,18 @@
         "url": "https://foundationcigarcompany.com/the-upsetters/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo"
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/the-upsetters-django-5x54-sumattra.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-upsetters/"
+      }
+    ],
+    "imageCaption": "The Upsetters · Django · 5 × 54",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -6528,9 +7293,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/the-upsetters-para-el-sapo-4-1_2-x-38-x-54-candela.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -6550,8 +7315,18 @@
         "url": "https://foundationcigarcompany.com/the-upsetters/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo"
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/the-upsetters-para-el-sapo-4-1_2-x-38-x-54-candela.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-upsetters/"
+      }
+    ],
+    "imageCaption": "The Upsetters · Para El Sapo · 4½ × 38 × 54",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -6562,9 +7337,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/the-upsetters-4-1_2-x-38-x-54-ct-shade.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -6584,8 +7359,18 @@
         "url": "https://foundationcigarcompany.com/the-upsetters/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo"
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/the-upsetters-4-1_2-x-38-x-54-ct-shade.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-upsetters/"
+      }
+    ],
+    "imageCaption": "The Upsetters · The Skipper · 4½ × 38 × 54",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -6596,9 +7381,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/the-upsetters-small-axe-4-1_4-x-40-ct-shade.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -6618,8 +7403,18 @@
         "url": "https://foundationcigarcompany.com/the-upsetters/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo"
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/the-upsetters-small-axe-4-1_4-x-40-ct-shade.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-upsetters/"
+      }
+    ],
+    "imageCaption": "The Upsetters · Small Axe · 4¼ × 40",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -6630,9 +7425,9 @@
     "handmade": "Not disclosed",
     "shape": "Not disclosed",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/the-upsetters-ska-4-x-32-ct-shade.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Manufacturer product image for the selected format.",
     "flavors": [
       "Not disclosed"
     ],
@@ -6652,8 +7447,18 @@
         "url": "https://foundationcigarcompany.com/the-upsetters/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo"
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/the-upsetters-ska-4-x-32-ct-shade.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/the-upsetters/"
+      }
+    ],
+    "imageCaption": "The Upsetters · Ska · 4 × 32",
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -6664,9 +7469,9 @@
     "handmade": "Not disclosed",
     "shape": "Perfecto Salomon",
     "boxPressed": "Not disclosed",
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/10-yr-aniv-edit-27-03-2025.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Official manufacturer image for this release.",
     "flavors": [
       "Not disclosed"
     ],
@@ -6687,8 +7492,17 @@
         "url": "https://foundationcigarcompany.com/10-yr-aniversario/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/10-yr-aniv-edit-27-03-2025.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/10-yr-aniversario/"
+      }
+    ],
+    "imageCaption": "Foundation 10-Year Anniversary — manufacturer product image",
     "facts": [
       [
         "01 / FORMAT",
@@ -6738,7 +7552,8 @@
         "https://foundationcigarcompany.com/10-yr-aniversario/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "brand": "FOUNDATION",
@@ -6749,9 +7564,9 @@
     "handmade": "Not disclosed",
     "shape": "Soft box-pressed",
     "boxPressed": true,
-    "image": "./assets/brands/foundation.webp",
-    "imageCredit": "Foundation brand logo",
-    "imageNote": "Brand logo, not an individual product photograph",
+    "image": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/1810-event-only500.png",
+    "imageCredit": "Foundation Cigar Company — manufacturer photograph",
+    "imageNote": "Official manufacturer image for this release.",
     "flavors": [
       "Not disclosed"
     ],
@@ -6772,8 +7587,17 @@
         "url": "https://foundationcigarcompany.com/primer-fabrica-1810/"
       }
     ],
-    "imageSources": [],
-    "imageCaption": "Foundation logo",
+    "imageSources": [
+      {
+        "label": "Original manufacturer product photograph",
+        "url": "https://foundationcigarcompany.com/wp-content/uploads/2025/03/1810-event-only500.png"
+      },
+      {
+        "label": "Manufacturer product page",
+        "url": "https://foundationcigarcompany.com/primer-fabrica-1810/"
+      }
+    ],
+    "imageCaption": "Primer Fábrica 1810 — manufacturer product image",
     "facts": [
       [
         "01 / FORMAT",
@@ -6823,7 +7647,8 @@
         "https://foundationcigarcompany.com/primer-fabrica-1810/",
         "Manufacturer specifications"
       ]
-    ]
+    ],
+    "imageTransparent": true
   },
   {
     "id": "cohiba-red-dot",
