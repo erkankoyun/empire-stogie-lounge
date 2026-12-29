@@ -768,6 +768,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #f2eee8;outline-offset:5p
   max-width: none;
   flex-shrink: 0;
   object-fit: contain;
-  clip-path: inset(0 1.9% 0 1.9%);
+  clip-path: inset(0 2.8% 0 2.8%);
+  filter: contrast(1.1);
   mix-blend-mode: screen;
 }
