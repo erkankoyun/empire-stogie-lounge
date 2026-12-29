@@ -817,7 +817,11 @@ button:focus-visible,a:focus-visible{outline:2px solid #f2eee8;outline-offset:5p
 .brand-logo-panel img:is([src*="new-mercy-moto.webp"], [src*="punch.webp"], [src*="color-logo.svg"], [src*="montecristo.webp"]) {
   filter: brightness(1.16);
 }
-.brand-logo-panel img:is([src*="macanudo.webp"], [src*="my-father.webp"]) {
+.brand-logo-panel img[src*="macanudo.webp"] {
+  /* Richer gold and red on black, retaining the original emblem and lettering. */
+  filter: brightness(2) saturate(1.3);
+}
+.brand-logo-panel img[src*="my-father.webp"] {
   filter: brightness(1.55);
 }
 .brand-logo-panel img[src*="el-rey-del-mundo.png"] { filter: brightness(1.3); }
