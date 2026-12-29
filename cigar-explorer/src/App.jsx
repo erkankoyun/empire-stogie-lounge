@@ -484,6 +484,9 @@ export default function App(){
           <feComposite in="SourceGraphic" in2="whiteKey" operator="in" />
         </filter>
 
+        <filter id="padron-gold-intact" colorInterpolationFilters="sRGB">
+          <feColorMatrix in="SourceGraphic" type="matrix" values="-0.204096 -0.686592 -0.069312 0 0.96  -0.161576 -0.543552 -0.054872 0 0.76  -0.072284 -0.243168 -0.024548 0 0.34  0 0 0 1 0"/>
+        </filter>
         <filter id="cohiba-dark-on-black" colorInterpolationFilters="sRGB">
           <feColorMatrix in="SourceGraphic" type="matrix" values="0 -1 0 0 1  -1 0 0 0 1  -1 0 0 0 1  0 0 0 1 0"/>
         </filter>
