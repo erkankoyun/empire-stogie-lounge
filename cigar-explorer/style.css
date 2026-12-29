@@ -879,3 +879,21 @@ button:focus-visible,a:focus-visible{outline:2px solid #f2eee8;outline-offset:5p
     .brand-logo-panel:has(> img[src*="macanudo.webp"]) { --macanudo-max-width: 430px; }
   }
 }
+
+/* More room for square, detailed brand emblems without cropping.
+   The My Father crest is the original colored artwork published on
+   myfathercigars.com/wp-content/uploads/2024/12/MF_Artistic-Logo-2-768x833.webp. */
+.brand-logo-panel:has(> img[src*="my-father-official-crest.webp"]),
+.brand-logo-panel:has(> img[src*="artesano-del-tobacco.webp"]) {
+  height: 184px;
+  padding: 4px;
+}
+.brand-logo-panel img[src*="my-father-official-crest.webp"] {
+  filter: brightness(1.12) saturate(1.08);
+}
+@media (max-width: 600px) {
+  .brand-logo-panel:has(> img[src*="my-father-official-crest.webp"]),
+  .brand-logo-panel:has(> img[src*="artesano-del-tobacco.webp"]) {
+    height: 180px;
+  }
+}
