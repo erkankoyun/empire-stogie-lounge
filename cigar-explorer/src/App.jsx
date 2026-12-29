@@ -27,6 +27,7 @@ function BrandLogo({ brand }) {
       {(brand.logoUrl || brand.logo) && !failed ? (
         <img src={brand.logoUrl || `./assets/brands/${brand.logo}?v=20261128`} alt="" width="240" height="128" loading="lazy" decoding="async" onError={() => setFailed(true)}/>
       ) : <span className="brand-monogram">{brand.initials}</span>}
+      {brand.secondaryLogoUrl && <img className="secondary-brand-logo" src={brand.secondaryLogoUrl} alt="" width="160" height="160" loading="lazy" decoding="async"/>}
     </span>
   );
 }

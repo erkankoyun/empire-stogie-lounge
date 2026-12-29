@@ -772,3 +772,21 @@ button:focus-visible,a:focus-visible{outline:2px solid #f2eee8;outline-offset:5p
   filter: contrast(1.1);
   mix-blend-mode: screen;
 }
+
+/* Genuine Privada and LCA emblems paired on one clean black panel. */
+.brand-logo-panel.privada-dual {
+  background: #000;
+  gap: clamp(8px, 2vw, 18px);
+}
+.brand-logo-panel.privada-dual img {
+  width: 47%;
+  height: 112%;
+  max-width: 155px;
+  flex-shrink: 1;
+  object-fit: contain;
+}
+.brand-logo-panel.privada-dual img.secondary-brand-logo {
+  width: 41%;
+  height: 88%;
+  max-width: 128px;
+}
