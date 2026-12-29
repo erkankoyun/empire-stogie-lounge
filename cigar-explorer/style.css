@@ -832,3 +832,9 @@ button:focus-visible,a:focus-visible{outline:2px solid #f2eee8;outline-offset:5p
 }
 /* Make the dark copper lettering legible on black. */
 .brand-logo-panel img[src*="my-father.webp"] { filter: brightness(2.2); }
+
+/* Larger Foundation and West Tampa marks, preserving the full artwork. */
+.brand-logo-panel:has(> img[src*="/foundation.webp"]),
+.brand-logo-panel:has(> img[src*="/west-tampa.webp"]) {
+  padding: 5px;
+}
