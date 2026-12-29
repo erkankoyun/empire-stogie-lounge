@@ -7651,6 +7651,374 @@
     "imageTransparent": true
   },
   {
+    "id": "padron-1964-anniversary-imperial-natural",
+    "brand": "PADRÓN",
+    "name": "1964 Anniversary Series Natural",
+    "variant": "Imperial",
+    "size": "6 × 54",
+    "strength": "Full",
+    "origin": "NICARAGUA",
+    "wrapper": "Nicaraguan sun-grown Natural",
+    "binder": "Nicaragua",
+    "filler": "Nicaragua",
+    "flavors": [
+      "Pepper",
+      "Leather",
+      "Cedar"
+    ],
+    "image": "https://c647068.ssl.cf2.rackcdn.com/products/007-030-0037.jpg",
+    "imageCredit": "Smokingpipes — single-cigar product photograph",
+    "source": "https://padron.com/padron-1964-anniversary-series/",
+    "sourceName": "Padrón Cigars",
+    "madeIn": "Nicaragua",
+    "rolledIn": "Nicaragua",
+    "factory": "Padrón",
+    "handmade": true,
+    "shape": "Toro · box-pressed",
+    "boxPressed": true,
+    "boxCount": "25",
+    "flavorSource": "https://www.smokingpipes.com/cigars/padron/moreinfo.cfm?product_id=20734",
+    "flavoring": "Published tasting observations; not added ingredients.",
+    "imageNote": "Natural photographed; the supplied Imperial box label does not identify wrapper shade. Natural is the likely visual match.",
+    "imageCaption": "Padrón · 1964 Anniversary Series Natural · Imperial · 6 × 54",
+    "sources": [
+      {
+        "label": "Manufacturer: dimensions, packaging and line specifications",
+        "url": "https://padron.com/padron-1964-anniversary-series/"
+      },
+      {
+        "label": "Selected natural vitola: construction and blend specifications",
+        "url": "https://www.smokingpipes.com/cigars/padron/moreinfo.cfm?product_id=20734"
+      },
+      {
+        "label": "Published tasting and strength observations",
+        "url": "https://www.smokingpipes.com/cigars/padron/moreinfo.cfm?product_id=20734"
+      },
+      {
+        "label": "Manufacturer: cigar-making process",
+        "url": "https://padron.com/vertically-integrated/"
+      }
+    ],
+    "imageSources": [
+      {
+        "label": "Full-length single cigar photograph",
+        "url": "https://c647068.ssl.cf2.rackcdn.com/products/007-030-0037.jpg"
+      }
+    ],
+    "facts": [
+      [
+        "01 / FORMAT",
+        "Imperial",
+        "6 × 54",
+        "Published length in inches × ring gauge.",
+        "https://padron.com/padron-1964-anniversary-series/",
+        "Manufacturer specifications"
+      ],
+      [
+        "02 / WRAPPER",
+        "Nicaraguan sun-grown Natural",
+        "OUTER LEAF",
+        "Natural is the likely match to the supplied photo; the box label does not name the wrapper shade.",
+        "https://www.smokingpipes.com/cigars/padron/moreinfo.cfm?product_id=20734",
+        "Natural vitola specifications"
+      ],
+      [
+        "03 / BINDER",
+        "Nicaragua",
+        "BINDER",
+        "Published tobacco origin.",
+        "https://www.smokingpipes.com/cigars/padron/moreinfo.cfm?product_id=20734",
+        "Natural vitola specifications"
+      ],
+      [
+        "04 / FILLER",
+        "Nicaragua",
+        "FILLER",
+        "Published tobacco origin.",
+        "https://www.smokingpipes.com/cigars/padron/moreinfo.cfm?product_id=20734",
+        "Natural vitola specifications"
+      ],
+      [
+        "05 / TOBACCO AGE",
+        "4 years",
+        "AGED TOBACCO",
+        "Manufacturer-stated tobacco age for the series.",
+        "https://padron.com/padron-1964-anniversary-series/",
+        "Manufacturer specifications"
+      ],
+      [
+        "06 / STRENGTH",
+        "Full",
+        "PUBLISHED CLASSIFICATION",
+        "A published classification, not a measure of health risk or nicotine exposure.",
+        "https://www.smokingpipes.com/cigars/padron/moreinfo.cfm?product_id=20734",
+        "Published profile"
+      ],
+      [
+        "07 / TASTING",
+        "Pepper + Leather",
+        "Cedar",
+        "Published tasting observations, not added ingredients.",
+        "https://www.smokingpipes.com/cigars/padron/moreinfo.cfm?product_id=20734",
+        "Published tasting observations"
+      ],
+      [
+        "08 / DOCUMENTED PACKAGE",
+        "25",
+        "STANDARD BOX COUNT",
+        "Manufacturer specification; not a statement of current stock.",
+        "https://padron.com/padron-1964-anniversary-series/",
+        "Manufacturer specifications"
+      ]
+    ]
+  },
+  {
+    "id": "padron-series-7000-natural",
+    "brand": "PADRÓN",
+    "name": "Padrón Series Natural",
+    "variant": "7000",
+    "size": "6¼ × 60",
+    "strength": "Medium–Full",
+    "origin": "NICARAGUA",
+    "wrapper": "Nicaraguan sun-grown Natural",
+    "binder": "Nicaragua",
+    "filler": "Nicaragua",
+    "flavors": [
+      "Cedar",
+      "Almond",
+      "Earth",
+      "Pepper"
+    ],
+    "image": "https://c647068.ssl.cf2.rackcdn.com/products/007-030-0081_2.7660.jpg",
+    "imageCredit": "Smokingpipes — single-cigar product photograph",
+    "source": "https://padron.com/padron-series/",
+    "sourceName": "Padrón Cigars",
+    "madeIn": "Nicaragua",
+    "rolledIn": "Nicaragua",
+    "factory": "Padrón",
+    "handmade": true,
+    "shape": "Grande (Gordo) · round",
+    "boxPressed": false,
+    "boxCount": "26",
+    "flavorSource": "https://nhcigars.com/padron-7000-natural-review/",
+    "flavoring": "Published tasting observations; not added ingredients.",
+    "imageNote": "Single cigar photograph of the Natural 7000, matching the supplied box label.",
+    "imageCaption": "Padrón · Padrón Series Natural · 7000 · 6¼ × 60",
+    "sources": [
+      {
+        "label": "Manufacturer: dimensions, packaging and line specifications",
+        "url": "https://padron.com/padron-series/"
+      },
+      {
+        "label": "Selected natural vitola: construction and blend specifications",
+        "url": "https://www.smokingpipes.com/cigars/padron/moreinfo.cfm?product_id=41130"
+      },
+      {
+        "label": "Published tasting and strength observations",
+        "url": "https://nhcigars.com/padron-7000-natural-review/"
+      },
+      {
+        "label": "Manufacturer: cigar-making process",
+        "url": "https://padron.com/vertically-integrated/"
+      }
+    ],
+    "imageSources": [
+      {
+        "label": "Full-length single cigar photograph",
+        "url": "https://c647068.ssl.cf2.rackcdn.com/products/007-030-0081_2.7660.jpg"
+      }
+    ],
+    "facts": [
+      [
+        "01 / FORMAT",
+        "7000",
+        "6¼ × 60",
+        "Published length in inches × ring gauge.",
+        "https://padron.com/padron-series/",
+        "Manufacturer specifications"
+      ],
+      [
+        "02 / WRAPPER",
+        "Nicaraguan sun-grown Natural",
+        "OUTER LEAF",
+        "Natural variation specified by the supplied box label.",
+        "https://www.smokingpipes.com/cigars/padron/moreinfo.cfm?product_id=41130",
+        "Natural vitola specifications"
+      ],
+      [
+        "03 / BINDER",
+        "Nicaragua",
+        "BINDER",
+        "Published tobacco origin.",
+        "https://www.smokingpipes.com/cigars/padron/moreinfo.cfm?product_id=41130",
+        "Natural vitola specifications"
+      ],
+      [
+        "04 / FILLER",
+        "Nicaragua",
+        "FILLER",
+        "Published tobacco origin.",
+        "https://www.smokingpipes.com/cigars/padron/moreinfo.cfm?product_id=41130",
+        "Natural vitola specifications"
+      ],
+      [
+        "05 / TOBACCO AGE",
+        "At least 2½ years",
+        "AGED TOBACCO",
+        "Manufacturer-stated tobacco age for the series.",
+        "https://padron.com/padron-series/",
+        "Manufacturer specifications"
+      ],
+      [
+        "06 / STRENGTH",
+        "Medium–Full",
+        "PUBLISHED CLASSIFICATION",
+        "A published classification, not a measure of health risk or nicotine exposure.",
+        "https://padron.com/padron-series/",
+        "Published profile"
+      ],
+      [
+        "07 / TASTING",
+        "Cedar + Almond",
+        "Earth · Pepper",
+        "Published tasting observations, not added ingredients.",
+        "https://nhcigars.com/padron-7000-natural-review/",
+        "Published tasting observations"
+      ],
+      [
+        "08 / DOCUMENTED PACKAGE",
+        "26",
+        "STANDARD BOX COUNT",
+        "Manufacturer specification; not a statement of current stock.",
+        "https://padron.com/padron-series/",
+        "Manufacturer specifications"
+      ]
+    ]
+  },
+  {
+    "id": "padron-1964-anniversary-corona-natural",
+    "brand": "PADRÓN",
+    "name": "1964 Anniversary Series Natural",
+    "variant": "Corona",
+    "size": "6 × 42",
+    "strength": "Medium–Full",
+    "origin": "NICARAGUA",
+    "wrapper": "Nicaraguan sun-grown Natural",
+    "binder": "Nicaragua",
+    "filler": "Nicaragua",
+    "flavors": [
+      "Earth",
+      "Black pepper",
+      "Nutmeg",
+      "Leather"
+    ],
+    "image": "https://c647068.ssl.cf2.rackcdn.com/products/007-030-0143_2.3011.jpg",
+    "imageCredit": "Smokingpipes — single-cigar product photograph",
+    "source": "https://padron.com/padron-1964-anniversary-series/",
+    "sourceName": "Padrón Cigars",
+    "madeIn": "Nicaragua",
+    "rolledIn": "Nicaragua",
+    "factory": "Padrón",
+    "handmade": true,
+    "shape": "Corona · box-pressed",
+    "boxPressed": true,
+    "boxCount": "25",
+    "flavorSource": "https://www.cigarslover.com/padron-1964-anniversary-series-corona-natural/",
+    "flavoring": "Published tasting observations; not added ingredients.",
+    "imageNote": "Single cigar photograph of the Natural Corona, matching the supplied box label.",
+    "imageCaption": "Padrón · 1964 Anniversary Series Natural · Corona · 6 × 42",
+    "sources": [
+      {
+        "label": "Manufacturer: dimensions, packaging and line specifications",
+        "url": "https://padron.com/padron-1964-anniversary-series/"
+      },
+      {
+        "label": "Selected natural vitola: construction and blend specifications",
+        "url": "https://www.cigarslover.com/padron-1964-anniversary-series-corona-natural/"
+      },
+      {
+        "label": "Published tasting and strength observations",
+        "url": "https://www.cigarslover.com/padron-1964-anniversary-series-corona-natural/"
+      },
+      {
+        "label": "Manufacturer: cigar-making process",
+        "url": "https://padron.com/vertically-integrated/"
+      }
+    ],
+    "imageSources": [
+      {
+        "label": "Full-length single cigar photograph",
+        "url": "https://c647068.ssl.cf2.rackcdn.com/products/007-030-0143_2.3011.jpg"
+      }
+    ],
+    "facts": [
+      [
+        "01 / FORMAT",
+        "Corona",
+        "6 × 42",
+        "Published length in inches × ring gauge.",
+        "https://padron.com/padron-1964-anniversary-series/",
+        "Manufacturer specifications"
+      ],
+      [
+        "02 / WRAPPER",
+        "Nicaraguan sun-grown Natural",
+        "OUTER LEAF",
+        "Natural variation specified by the supplied box label.",
+        "https://www.cigarslover.com/padron-1964-anniversary-series-corona-natural/",
+        "Natural vitola specifications"
+      ],
+      [
+        "03 / BINDER",
+        "Nicaragua",
+        "BINDER",
+        "Published tobacco origin.",
+        "https://www.cigarslover.com/padron-1964-anniversary-series-corona-natural/",
+        "Natural vitola specifications"
+      ],
+      [
+        "04 / FILLER",
+        "Nicaragua",
+        "FILLER",
+        "Published tobacco origin.",
+        "https://www.cigarslover.com/padron-1964-anniversary-series-corona-natural/",
+        "Natural vitola specifications"
+      ],
+      [
+        "05 / TOBACCO AGE",
+        "4 years",
+        "AGED TOBACCO",
+        "Manufacturer-stated tobacco age for the series.",
+        "https://padron.com/padron-1964-anniversary-series/",
+        "Manufacturer specifications"
+      ],
+      [
+        "06 / STRENGTH",
+        "Medium–Full",
+        "PUBLISHED CLASSIFICATION",
+        "A published classification, not a measure of health risk or nicotine exposure.",
+        "https://www.cigarslover.com/padron-1964-anniversary-series-corona-natural/",
+        "Published profile"
+      ],
+      [
+        "07 / TASTING",
+        "Earth + Black pepper",
+        "Nutmeg · Leather",
+        "Published tasting observations, not added ingredients.",
+        "https://www.cigarslover.com/padron-1964-anniversary-series-corona-natural/",
+        "Published tasting observations"
+      ],
+      [
+        "08 / DOCUMENTED PACKAGE",
+        "25",
+        "STANDARD BOX COUNT",
+        "Manufacturer specification; not a statement of current stock.",
+        "https://padron.com/padron-1964-anniversary-series/",
+        "Manufacturer specifications"
+      ]
+    ]
+  },
+  {
     "id": "cohiba-red-dot",
     "brand": "COHIBA",
     "name": "Red Dot",

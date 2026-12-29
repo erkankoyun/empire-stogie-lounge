@@ -2,6 +2,7 @@
 export const BRAND_DEFINITIONS = [
   { name: "ALEC & BRADLEY", accent: "#bc9a53", logo: "alec-and-bradley.webp", tone: "light" },
   { name: "FOUNDATION", accent: "#d6aa3f", logo: "foundation.webp", tone: "light" },
+  { name: "PADRÓN", accent: "#a88142", logoUrl: "https://padron.com/wp-content/uploads/2020/02/cropped-PadronLogoScript_W-3.png", tone: "dark" },
   { name: "COHIBA", accent: "#cf1235", logo: "cohiba.webp", tone: "light" },
   { name: "PERDOMO", accent: "#d6b557", logo: "perdomo.webp", tone: "dark" },
   { name: "PLASENCIA", accent: "#d4a24b", logo: "plasencia.webp", tone: "dark" },

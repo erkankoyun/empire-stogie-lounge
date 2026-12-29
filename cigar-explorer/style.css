@@ -746,3 +746,13 @@ button:focus-visible,a:focus-visible{outline:2px solid #f2eee8;outline-offset:5p
   outline: 0 !important;
   border: 0 !important;
 }
+
+/* Padrón single-product photographs share a white studio backdrop.
+   Use the existing full white-key matte so only the cigar is visible. */
+.photo-shell > img[src*="c647068.ssl.cf2.rackcdn.com/products/007-030-"] {
+  filter: url(#remove-olmec-claro-bg) !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border: 0 !important;
+  outline: 0 !important;
+}
