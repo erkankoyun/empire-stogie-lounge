@@ -824,3 +824,10 @@ button:focus-visible,a:focus-visible{outline:2px solid #f2eee8;outline-offset:5p
 .brand-logo-panel.wordmark-white img { filter: url(#remove-olmec-claro-bg) brightness(1.22); }
 /* The Drew Estate original has a blue square around its light crest. */
 .brand-logo-panel img[src*="host_de_logo.jpg"] { filter: grayscale(1) contrast(4); }
+
+/* Keep Warped's white wordmark while knocking out its photographic backdrop. */
+.brand-logo-panel img[src*="warpedcigars.com/img/share.jpg"] {
+  filter: grayscale(1) brightness(.76) contrast(8);
+}
+/* Make the dark copper lettering legible on black. */
+.brand-logo-panel img[src*="my-father.webp"] { filter: brightness(2.2); }
