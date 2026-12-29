@@ -5,7 +5,7 @@ export const BRAND_DEFINITIONS = [
   { name: "FOUNDATION", accent: "#d6aa3f", logo: "foundation.webp", tone: "dark", logoStyle: "black-logo-panel" },
   { name: "PLASENCIA", accent: "#d4a24b", logo: "plasencia.webp", tone: "dark" },
   { name: "PRIVADA CIGAR CLUB - LCA", displayName: "PRIVADA CIGAR CLUB – LCA", accent: "#c9a66b", logoUrl: "https://privadacigarclub.com/cdn/shop/files/Privada_Logo_2022_6f37a7bb-c4d1-4f0e-891f-6f56e2353207.png?crop=center&height=645&v=1756989498&width=645", secondaryLogoUrl: "https://www.lccigars.com/assets/brands/lca.png", tone: "dark", logoStyle: "privada-dual" },
-  { name: "COHIBA", accent: "#cf1235", logo: "cohiba.webp", tone: "light" },
+  { name: "COHIBA", accent: "#cf1235", logo: "cohiba.webp", tone: "dark", logoStyle: "cohiba-dark" },
   { name: "PERDOMO", accent: "#d6b557", logo: "perdomo.webp", tone: "dark" },
   { name: "NEW MERCY MOTO CIGAR CO.", accent: "#ba935e", logo: "new-mercy-moto.webp", tone: "light" },
   { name: "ALEC & BRADLEY", accent: "#bc9a53", logo: "alec-and-bradley.webp", tone: "light" },

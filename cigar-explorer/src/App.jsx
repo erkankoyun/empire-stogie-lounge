@@ -484,6 +484,10 @@ export default function App(){
           <feComposite in="SourceGraphic" in2="whiteKey" operator="in" />
         </filter>
 
+        <filter id="cohiba-dark-on-black" colorInterpolationFilters="sRGB">
+          <feColorMatrix in="SourceGraphic" type="matrix" values="0 -1 0 0 1  -1 0 0 0 1  -1 0 0 0 1  0 0 0 1 0"/>
+        </filter>
+
         <filter id="remove-viva-bg" colorInterpolationFilters="sRGB">
           <feColorMatrix
             in="SourceGraphic"
