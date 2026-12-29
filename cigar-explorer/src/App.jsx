@@ -467,6 +467,22 @@ export default function App(){
           </feComponentTransfer>
         </filter>
 
+        {/* Olmec Claro catalog photographs have a white studio backdrop.
+            Use a dedicated white-key matte, preserving the original cigar colors
+            and making near-white pixels fully transparent (including on iOS). */}
+        <filter id="remove-olmec-claro-bg" colorInterpolationFilters="sRGB">
+          <feColorMatrix
+            in="SourceGraphic"
+            type="matrix"
+            values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -0.2126 -0.7152 -0.0722 0 1"
+            result="inverseWhite"
+          />
+          <feComponentTransfer in="inverseWhite" result="whiteKey">
+            <feFuncA type="linear" slope="12.5" intercept="-0.875" />
+          </feComponentTransfer>
+          <feComposite in="SourceGraphic" in2="whiteKey" operator="in" />
+        </filter>
+
         <filter id="remove-viva-bg" colorInterpolationFilters="sRGB">
           <feColorMatrix
             in="SourceGraphic"

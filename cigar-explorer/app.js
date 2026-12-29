@@ -27,7 +27,7 @@ Error generating stack: `+i.message+`
                 1
                 .82
                 0
-              `})})]}),(0,d.jsxs)("filter",{id:"remove-viva-bg",colorInterpolationFilters:"sRGB",children:[(0,d.jsx)("feColorMatrix",{in:"SourceGraphic",type:"matrix",values:`
+              `})})]}),(0,d.jsxs)("filter",{id:"remove-olmec-claro-bg",colorInterpolationFilters:"sRGB",children:[(0,d.jsx)("feColorMatrix",{in:"SourceGraphic",type:"matrix",values:"0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -0.2126 -0.7152 -0.0722 0 1",result:"inverseWhite"}),(0,d.jsx)("feComponentTransfer",{in:"inverseWhite",result:"whiteKey",children:(0,d.jsx)("feFuncA",{type:"linear",slope:"12.5",intercept:"-0.875"})}),(0,d.jsx)("feComposite",{in:"SourceGraphic",in2:"whiteKey",operator:"in"})]}),(0,d.jsxs)("filter",{id:"remove-viva-bg",colorInterpolationFilters:"sRGB",children:[(0,d.jsx)("feColorMatrix",{in:"SourceGraphic",type:"matrix",values:`
               1 0 0 0 0
               0 1 0 0 0
               0 0 1 0 0
