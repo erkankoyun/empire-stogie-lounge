@@ -842,3 +842,40 @@ button:focus-visible,a:focus-visible{outline:2px solid #f2eee8;outline-offset:5p
 .brand-logo-panel:has(> img[src*="/west-tampa.webp"]) {
   padding: 5px;
 }
+
+/* Macanudo: preserve the existing emblem and recolor the original wordmark's
+   transparent silhouette in a single bright gold. The 30% cut lies in the
+   clear gap between the emblem and wordmark within the 960 x 192 source. */
+@supports ((mask-image: url("")) or (-webkit-mask-image: url(""))) {
+  .brand-logo-panel:has(> img[src*="macanudo.webp"]) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    place-items: center;
+    --macanudo-max-width: 510px;
+  }
+  .brand-logo-panel:has(> img[src*="macanudo.webp"]) > img,
+  .brand-logo-panel:has(> img[src*="macanudo.webp"])::after {
+    grid-area: 1 / 1;
+    width: min(100%, var(--macanudo-max-width));
+    height: auto;
+    aspect-ratio: 5 / 1;
+    align-self: center;
+    justify-self: center;
+  }
+  .brand-logo-panel > img[src*="macanudo.webp"] {
+    clip-path: inset(0 70% 0 0);
+  }
+  .brand-logo-panel:has(> img[src*="macanudo.webp"])::after {
+    content: "";
+    background: #f8d663;
+    -webkit-mask: url("./assets/brands/macanudo.webp?v=20261128") center / 100% 100% no-repeat;
+    mask: url("./assets/brands/macanudo.webp?v=20261128") center / 100% 100% no-repeat;
+    mask-mode: alpha;
+    clip-path: inset(0 0 0 30%);
+    pointer-events: none;
+  }
+  @media (max-width: 600px) {
+    .brand-logo-panel:has(> img[src*="macanudo.webp"]) { --macanudo-max-width: 430px; }
+  }
+}
