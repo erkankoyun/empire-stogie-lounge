@@ -11,8 +11,8 @@ const BUSINESS = {
   instagram: 'https://www.instagram.com/empirestogielounge',
   facebook: 'https://www.facebook.com/share/1Djrby26UD/?mibextid=wwXIfr',
   hours: {
-    0: ['11:00', '21:00'],
-    1: ['11:00', '21:00'],
+    0: ['11:00', '18:00'],
+    1: ['11:00', '18:00'],
     2: ['11:00', '21:00'],
     3: ['11:00', '21:00'],
     4: ['11:00', '21:00'],
@@ -121,7 +121,7 @@ function updateTodayHours() {
 
 updateTodayHours();
 if (visitHoursText) {
-  visitHoursText.textContent = 'Monday–Sunday · 11 AM–9 PM';
+  visitHoursText.textContent = 'Sun–Mon · 11 AM–6 PM | Tue–Sat · 11 AM–9 PM';
 }
 
 // Premium gallery lightbox.
