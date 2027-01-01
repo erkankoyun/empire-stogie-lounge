@@ -96,7 +96,6 @@ if (BUSINESS.phone) {
 
 // Verified regular hours. NFL game nights may run later than the posted closing time.
 const hoursStatus = document.getElementById('hoursStatus');
-const visitHoursText = document.getElementById('visitHoursText');
 
 function formatBusinessTime(value) {
   const [hourText, minuteText] = value.split(':');
@@ -120,9 +119,6 @@ function updateTodayHours() {
 }
 
 updateTodayHours();
-if (visitHoursText) {
-  visitHoursText.textContent = 'Sun–Mon · 11 AM–6 PM | Tue–Sat · 11 AM–9 PM';
-}
 
 // Premium gallery lightbox.
 const galleryItems = Array.from(document.querySelectorAll('.gallery-card'));
